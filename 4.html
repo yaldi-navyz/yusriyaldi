@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفصل الرابع: التوسط في الدين | تفسير متكامل مع علوم القرآن</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy-deep: #0a192f;
+            --navy-light: #112240;
+            --gold-primary: #d4af37;
+            --gold-light: #f3e5ab;
+            --cream: #f8f5f2;
+            --text-dark: #1a1a1a;
+            --text-muted: #4a4a4a;
+            --shadow-soft: 0 10px 30px -10px rgba(10, 25, 47, 0.15);
+            --shadow-gold: 0 10px 30px -10px rgba(212, 175, 55, 0.3);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 2.0;
+            font-size: 1.15rem;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Amiri', serif;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+
+        .modern-text { font-family: 'Tajawal', sans-serif; }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 1.5rem 2rem;
+            border-bottom: 3px solid var(--gold-primary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .back-link {
+            color: var(--gold-light);
+            text-decoration: none;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.95rem;
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--gold-primary);
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover { background: var(--gold-primary); color: var(--navy-deep); }
+
+        .book-title {
+            color: var(--gold-primary);
+            font-size: 1.2rem;
+            font-family: 'Amiri', serif;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 3px solid var(--gold-primary);
+        }
+
+        .hero .chapter-number {
+            display: inline-block;
+            background: var(--gold-primary);
+            color: var(--navy-deep);
+            padding: 0.5rem 2rem;
+            border-radius: 30px;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            color: var(--gold-primary);
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .hero .subtitle {
+            color: var(--gold-light);
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-style: italic;
+        }
+
+        .author-info {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            align-items: center;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.95rem;
+            color: #a8b2d1;
+        }
+
+        .author-info .dot { color: var(--gold-primary); }
+
+        /* CONTAINER */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        /* SECTION CARD */
+        .section-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 2rem;
+            overflow: hidden;
+            border-right: 5px solid var(--gold-primary);
+            transition: all 0.3s;
+        }
+
+        .section-card:hover { box-shadow: var(--shadow-gold); }
+
+        .section-header {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--gold-primary);
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.3s;
+        }
+
+        .section-header:hover { background: var(--navy-light); }
+
+        .section-letter {
+            background: var(--gold-primary);
+            color: var(--navy-deep);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .section-title {
+            flex: 1;
+            font-size: 1.4rem;
+            color: var(--gold-primary);
+        }
+
+        .toggle-icon {
+            color: var(--gold-light);
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .section-card.active .toggle-icon { transform: rotate(180deg); }
+
+        .section-content {
+            padding: 2rem;
+            display: none;
+        }
+
+        .section-card.active .section-content { display: block; }
+
+        .section-content p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        .definition-box {
+            background: var(--cream);
+            border-right: 4px solid var(--gold-primary);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .definition-box strong {
+            color: var(--navy-deep);
+            font-size: 1.1rem;
+        }
+
+        .highlight-term {
+            color: var(--gold-primary);
+            font-weight: bold;
+        }
+
+        .essence-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .essence-item {
+            background: var(--cream);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-top: 3px solid var(--gold-primary);
+        }
+
+        .essence-item h4 {
+            color: var(--navy-deep);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* TABEL */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .comparison-table th {
+            background: var(--navy-deep);
+            color: var(--gold-primary);
+            padding: 1.2rem;
+            text-align: right;
+            font-family: 'Amiri', serif;
+            font-size: 1.15rem;
+        }
+
+        .comparison-table td {
+            padding: 1.2rem;
+            border-bottom: 1px solid #eee;
+            color: var(--text-muted);
+            text-align: right;
+        }
+
+        .comparison-table tr:hover td { background: var(--cream); }
+
+        /* VIDEO BUTTON */
+        .video-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: linear-gradient(135deg, #c0392b, #e74c3c);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 1.5rem;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+            transition: all 0.3s;
+        }
+
+        .video-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
+        }
+
+        /* PRINCIPLE BOX */
+        .principle-box {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border-right: 4px solid var(--gold-primary);
+        }
+
+        .principle-box strong { color: var(--gold-primary); }
+
+        /* KEYWORDS */
+        .keywords-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .keywords-title {
+            color: var(--navy-deep);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .keywords-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            justify-content: center;
+        }
+
+        .keyword-tag {
+            background: var(--cream);
+            color: var(--navy-deep);
+            padding: 0.5rem 1.2rem;
+            border-radius: 30px;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.95rem;
+            border: 1px solid var(--gold-primary);
+            transition: all 0.3s;
+        }
+
+        .keyword-tag:hover {
+            background: var(--gold-primary);
+            color: var(--navy-deep);
+        }
+
+        /* QURAN VERSE */
+        .verse-section {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+            border: 2px solid var(--gold-primary);
+            position: relative;
+        }
+
+        .verse-section::before,
+        .verse-section::after {
+            content: '❋';
+            color: var(--gold-primary);
+            font-size: 2rem;
+            position: absolute;
+        }
+
+        .verse-section::before { top: 10px; right: 20px; }
+        .verse-section::after { bottom: 10px; left: 20px; }
+
+        .quran-text {
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-size: 2rem;
+            color: var(--gold-primary);
+            line-height: 2.5;
+            margin-bottom: 1.5rem;
+            direction: rtl;
+        }
+
+        .verse-translation {
+            font-style: italic;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .verse-reference {
+            color: var(--gold-primary);
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+        }
+
+        /* QUIZ CTA */
+        .quiz-cta {
+            background: linear-gradient(135deg, var(--gold-primary) 0%, #b8941f 100%);
+            color: var(--navy-deep);
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .quiz-cta h3 {
+            color: var(--navy-deep);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .quiz-cta p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .quiz-btn {
+            display: inline-block;
+            background: var(--navy-deep);
+            color: var(--gold-primary);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .quiz-btn:hover {
+            transform: scale(1.05);
+            background: var(--navy-light);
+        }
+
+        /* NAVIGATION */
+        .chapter-nav {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-decoration: none;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid transparent;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-btn:hover {
+            border-color: var(--gold-primary);
+            transform: translateY(-3px);
+        }
+
+        .nav-btn .nav-label {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .nav-btn .nav-title {
+            color: var(--navy-deep);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .nav-btn.next { text-align: left; flex-direction: row-reverse; }
+
+        /* MODAL */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            inset: 0;
+            background: rgba(10, 25, 47, 0.95);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            position: relative;
+            width: 90%;
+            max-width: 900px;
+            aspect-ratio: 16/9;
+            background: #000;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid var(--gold-primary);
+        }
+
+        .modal-content iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: -45px;
+            left: 0;
+            color: var(--gold-primary);
+            font-size: 2.5rem;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--navy-deep);
+            color: var(--cream);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 3px solid var(--gold-primary);
+        }
+
+        footer h3 { color: var(--gold-primary); margin-bottom: 1rem; }
+        footer a { color: var(--gold-primary); text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .section-title { font-size: 1.1rem; }
+            .quran-text { font-size: 1.5rem; }
+            .header-content { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="back-link">→ قائمة المحتويات</a>
+            <div class="book-title">تفسير متكامل مع علوم القرآن</div>
+            <a href="5.html" class="back-link">الفصل الخامس ←</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <span class="chapter-number">الفصل الرابع من ٦</span>
+        <h1>التَّوَسُّطُ فِي الدِّينِ لِجِيلِ الشَّبَابِ</h1>
+        <p class="subtitle">تفسيرُ آيةِ الوسطيةِ في ضوءِ علومِ القرآنِ، مع تطبيقِ منهجِ أسبابِ النزولِ والمناسبةِ والمفرداتِ اللغويةِ في فهمِ مفهومِ أُمَّةً وَسَطًا وتطبيقِه في المدارسِ الدينيةِ</p>
+        <div class="author-info">
+            <span>يوسري يالدي</span>
+            <span class="dot">·</span>
+            <span>المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</span>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <!-- SECTION A -->
+        <div class="section-card active">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">أ</div>
+                <h2 class="section-title">الدرس الأول: سورة البقرة ١٤٣</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="verse-section" style="margin-top: 0;">
+                    <div class="quran-text">
+                        وَكَذَٰلِكَ جَعَلۡنَٰكُمۡ أُمَّةٗ وَسَطٗا لِّتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيۡكُمۡ شَهِيدٗاۗ وَمَا جَعَلۡنَا ٱلۡقِبۡلَةَ ٱلَّتِي كُنتَ عَلَيۡهَآ إِلَّا لِنَعۡلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيۡهِۚ وَإِن كَانَتۡ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمۡۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٞ رَّحِيمٞ
+                    </div>
+                    <p class="verse-reference">— سورة البقرة [٢]: ١٤٣</p>
+                </div>
+
+                <h3>١. دراسة مكية الآية ومدنيتها</h3>
+                <p>بِالْمَنْهَجِ السَّمَاعِيِّ النَّقْلِيِّ، تُصَنَّفُ الآيَةُ ١٤٣ مِنْ سُورَةِ الْبَقَرَةِ ضِمْنَ الآيَاتِ <span class="highlight-term">الْمَدَنِيَّةِ</span>؛ إِذْ دَلَّتْ رِوَايَاتُ أَسْبَابِ النُّزُولِ عَلَى أَنَّهَا نَزَلَتْ بَعْدَ حَادِثَةِ تَحْوِيلِ الْقِبْلَةِ مِنْ بَيْتِ الْمَقْدِسِ إِلَى الْكَعْبَةِ فِي الْمَدِينَةِ الْمُنَوَّرَةِ، حِينَ تَسَاءَلَ بَعْضُ الصَّحَابَةِ عَنْ مَصِيرِ إِخْوَانِهِمْ الَّذِينَ مَاتُوا وَهُمْ يُصَلُّونَ إِلَى الْقِبْلَةِ الأُولَى، فَجَاءَتِ الآيَةُ تَثْبِيتًا لِقُلُوبِهِمْ وَبَيَانًا لأَنَّ اللَّهَ لا يُضَيِّعُ إِيمَانَهُمْ. وَمِنْ ثَمَّ فَإِنَّ الْحُكْمَ بِمَدَنِيَّتِهَا مَبْنِيٌّ عَلَى نَقْلٍ صَحِيحٍ لا عَلَى مُجَرَّدِ الْقِيَاسِ وَالاجْتِهَادِ.</p>
+
+                <h3>٢. سبب النزول</h3>
+                <div class="definition-box">
+                    <p>قَالَ ابْنُ عَبَّاسٍ فِي رِوَايَةِ الْكَلْبِيِّ: كَانَ رِجَالٌ مِنْ أَصْحَابِ رَسُولِ اللَّهِ ﷺ قَدْ مَاتُوا عَلَى الْقِبْلَةِ الأُولَى، مِنْهُمْ <strong>أَسْعَدُ بْنُ زُرَارَةَ</strong>، وَ<strong>أَبُو أُمَامَةَ</strong> أَحَدُ بَنِي النَّجَّارِ، وَ<strong>الْبَرَاءُ بْنُ مَعْرُورٍ</strong> أَحَدُ بَنِي سَلَمَةَ، وَأَنْاسٌ آخَرُونَ، جَاءَتْ عُشَيْرُهُمْ فَقَالُوا: يَا رَسُولَ اللَّهِ تُوُفِّيَ إِخْوَانُنَا وَهُمْ يُصَلُّونَ إِلَى الْقِبْلَةِ الأُولَى، وَقَدْ صَرَفَكَ اللَّهُ تَعَالَى إِلَى قِبْلَةِ إِبْرَاهِيمَ، فَكَيْفَ بِإِخْوَانِنَا؟ فَأَنْزَلَ اللَّهُ: ﴿وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ﴾.</p>
+                    <p>ثُمَّ قَالَ: ﴿قَدْ نَرَى تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ﴾ وَذَلِكَ أَنَّ النَّبِيَّ ﷺ قَالَ لِجِبْرِيلَ: "وَدِدْتُ أَنَّ اللَّهَ تَعَالَى صَرَفَنِي عَنْ قِبْلَةِ الْيَهُودِ إِلَى غَيْرِهَا - وَكَانَ يُرِيدُ الْكَعْبَةَ لأَنَّهَا قِبْلَةُ إِبْرَاهِيمَ - فَقَالَ لَهُ جِبْرِيلُ: إِنَّمَا أَنَا عَبْدٌ مِثْلُكَ لا أَمْلِكُ شَيْئًا، فَسَلْ رَبَّكَ أَنْ يُحَوِّلَكَ عَنْهَا إِلَى قِبْلَةِ إِبْرَاهِيمَ. ثُمَّ ارْتَفَعَ جِبْرِيلُ وَجَعَلَ رَسُولُ اللَّهِ ﷺ يُدِيمُ النَّظَرَ إِلَى السَّمَاءِ رَجَاءَ أَنْ يَأْتِيَهُ جِبْرِيلُ بِمَا سَأَلَهُ. فَأَنْزَلَ اللَّهُ تَعَالَى هَذِهِ الآيَةَ.</p>
+                </div>
+
+                <h3>٣. المناسبة</h3>
+                <p>زَعَمَ الْيَهُودُ وَالنَّصَارَى أَنَّ إِبْرَاهِيمَ وَالأَنْبِيَاءَ مَعَهُ كَانُوا يَهُودًا وَنَصَارَى، وَقَدْ كَانَتْ قِبْلَةُ الأَنْبِيَاءِ بَيْتَ الْمَقْدِسِ، وَكَانَ صَلَوَاتُ اللَّهِ عَلَيْهِ وَهُوَ بِمَكَّةَ يَسْتَقْبِلُ بَيْتَ الْمَقْدِسِ، فَلَمَّا أُمِرَ بِالتَّوَجُّهِ إِلَى الْكَعْبَةِ الْمَشْرَفَةِ طَعَنَ الْيَهُودُ فِي رِسَالَتِهِ وَاتَّخَذُوا ذَلِكَ ذَرِيعَةً لِلنَّيْلِ مِنَ الإِسْلامِ وَقَالُوا: لَقَدِ اشْتَاقَ مُحَمَّدٌ إِلَى مَوْلِدِهِ وَعَنْ قَرِيبٍ يَرْجِعُ إِلَى دِينِ قَوْمِهِ، فَأَخْبَرَ اللَّهُ رَسُولَهُ الْكَرِيمَ بِمَا سَيَقُولُهُ السُّفَهَاءُ وَلَقَّنَهُ الْحُجَّةَ الدَّامِغَةَ لِيَرُدَّ عَلَيْهِمْ.</p>
+
+                <h3>٤. المفردات اللغوية</h3>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li><strong>{أُمَّةً وَسَطًا}:</strong> وَسَطُ كُلِّ شَيْءٍ خِيَارُهُ، وَالْمُرَادُ مِنْهُ أَنَّ أُمَّةَ مُحَمَّدٍ ﷺ خَيْرُ الأُمَمِ وَأَعْدَلُهَا. قَالَ الطَّبَرِيُّ: الْوَسَطُ فِي كَلامِ الْعَرَبِ: الْخِيَارُ وَقِيلَ: الْعَدْلُ.</li>
+                    <li><strong>{يَنقَلِبْ عَلَى عَقِبَيْهِ}:</strong> يَرْجِعُ إِلَى الْكُفْرِ بَعْدَ الإِيمَانِ.</li>
+                    <li><strong>{لَكَبِيرَةً}:</strong> شَاقَّةٌ عَلَى النَّفْسِ صَعْبَةٌ لا تُطَاقُ إِلا بِجِهَادٍ كَبِيرٍ، وَهِيَ التَّحْوِيلَةُ مِنْ قِبْلَةٍ مَأْلُوفَةٍ إِلَى قِبْلَةٍ حَدِيثَةٍ.</li>
+                    <li><strong>{لِرَءُوفٌ رَّحِيمٌ}:</strong> ذُو رَأْفَةٍ وَرَحْمَةٍ بِعِبَادِهِ الْمُؤْمِنِينَ.</li>
+                </ul>
+
+                <h3>٥. التفسير</h3>
+                <p>يَقُولُ تَعَالَى: ﴿وَكَذَلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا﴾ أَيْ خِيَارًا عُدُولًا، أَيْ: كَمَا هَدَيْنَاكُمْ إِلَى أَفْضَلِ قِبْلَةٍ وَهِيَ الْكَعْبَةُ قِبْلَةُ إِبْرَاهِيمَ عَلَيْهِ السَّلامُ جَعَلْنَاكُمْ خَيْرَ أُمَّةٍ وَأَعْدَلَهَا فَأَهَّلْنَاكُمْ بِذَلِكَ لِلشَّهَادَةِ عَلَى الأُمَمِ يَوْمَ الْقِيَامَةِ إِذَا أَنْكَرُوا أَنَّ رُسُلَهُمْ قَدْ بَلَّغَتْهُمْ رِسَالاتِ رَبِّهِمْ، وَأَنْتُمْ لِذَلِكَ لا تَشْهَدُونَ عَلَيْكُمُ الأُمَمُ وَلَكِنْ يَشْهَدُ عَلَيْكُمْ رَسُولُكُمْ.</p>
+                <p>وَقَالَ الصَّابُونِيُّ: كَمَا هَدَيْنَاكُمْ إِلَى الإِسْلامِ كَذَلِكَ جَعَلْنَاكُمْ يَا مَعْشَرَ الْمُؤْمِنِينَ أُمَّةً عُدُولًا خِيَارًا.</p>
+                <p>وَقَالَ أَحْمَدُ مُصْطَفَى الْمَرَاغِيُّ: ﴿وَكَذَلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا﴾ أَيْ وَقَدْ جَعَلْنَا الْمُسْلِمِينَ خِيَارًا وَعُدُولًا، لأَنَّهُمْ وَسَطٌ فَلَيْسُوا مِنْ أَرْبَابِ الْغُلُوِّ فِي الدِّينِ الْمُفَرِّطِينَ، وَلا مِنْ أَرْبَابِ التَّعْطِيلِ الْمُفَرِّطِينَ.</p>
+                <p>ثُمَّ ذَكَرَ تَعَالَى الْعِلَّةَ فِي تَحْوِيلِ الْقِبْلَةِ فَقَالَ: ﴿وَمَا جَعَلْنَا الْقِبْلَةَ الَّتِي كُنتَ عَلَيْهَا إِلا لِنَعْلَمَ مَن يَتَّبِعُ الرَّسُولَ مِمَّن يَنقَلِبُ عَلَى عَقِبَيْهِ﴾ فَثَبَتَ عَلَى إِيمَانِهِ وَطَاعَتِهِ وَانْقِيَادِهِ لِلَّهِ وَلِرَسُولِهِ مِمَّنْ يَتَأَثَّرُ فِيهِ نَقْدُ السُّفَهَاءِ فَتَضْطَرِبُ نَفْسُهُ وَيُجَازِي السُّفَهَاءَ فَيَهْلِكُ بِالرِّدَّةِ مَعَهُمْ.</p>
+
+                <h3>٦. من فوائد الآيات</h3>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li>أفضليةُ أُمَّةِ الإِسْلامِ عَلَى سَائِرِ الأُمَمِ لِكَوْنِهَا أُمَّةَ الْوَسَطِ وَالْوَسَطِيَّةُ شِعَارُهَا.</li>
+                    <li>جَوَازُ امْتِحَانِ الْمُؤْمِنِ وَجَرَيَانِهِ عَلَيْهِ.</li>
+                    <li>صِحَّةُ صَلاةِ مَنْ صَلَّى إِلَى غَيْرِ الْقِبْلَةِ وَهُوَ لا يَعْلَمُ ذَلِكَ وَلَهُ أَجْرُهَا وَلَيْسَ عَلَيْهِ إِعَادَتُهَا وَلَوْ صَلَّى شُهُورًا إِلَى غَيْرِ الْقِبْلَةِ مَا دَامَ قَدِ اجْتَهَدَ فِي مَعْرِفَةِ الْقِبْلَةِ.</li>
+                </ul>
+
+                <h3>٧. علاقة علوم القرآن بتفسير الآية</h3>
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>جانب المكي والمدني وأسباب النزول</h4>
+                        <p>يتعلق تفسير الآية بسياق تحويل القبلة من بيت المقدس إلى الكعبة، وبيان كون ذلك امتحاناً للمؤمنين. وهذا السياق ثابت أنه وقع بعد الهجرة في المدينة، فيدخل في باب الآيات المدنية.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>الجانب اللغوي والبلاغي</h4>
+                        <p>يُجمع المفسرون على تفسير "وسطاً" بـ"خياراً عدولاً"، فالوسط في اللغة هو ما استوت إليه النسب من الجانبين، فيكون أعدل المواضع وأشرفها.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>علم المناسبة عند البقاعي</h4>
+                        <p>إشارة البقاعي في "نظم الدرر" إلى الربط بين "وسطية القبلة" و"وسطية الأمة" تمثّل تطبيقاً واضحاً لعلم مناسبة الآيات والسور.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>المقاصد القرآنية</h4>
+                        <p>قولُه: "فأهلناكم بذلك للشهادة على الأمم يوم القيامة" يكشف عن مقصد قرآني كبير، وهو جعل هذه الأمة شاهدة على الناس.</p>
+                    </div>
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_BAQARAH143">
+                    ▶🎬 عرض الفيديو: تفسير سورة البقرة ١٤٣
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION B -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">ب</div>
+                <h2 class="section-title">مفهوم الوسطية في التعليم الإسلامي</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>مفهومُ <span class="highlight-term">الوسطية</span> (Wasathiyah) هو جوهرُ تعاليمِ الإسلامِ، وقد تجلى في وصفِ اللهِ تعالى لهذه الأمةِ بأنها "أمة وسطاً"، أي أمةً خيرةً عادلةً معتدلةً، لا تفرطُ ولا تُفرِّطُ، ولا تغلو ولا تقصّر.</p>
+
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>🎯 التوسط (Tawassuth)</h4>
+                        <p>أخذُ وسطِ الأمرِ بينَ طرفيِ الغلوِّ والتفريطِ، وهو مبدأُ التوازنِ في كلِّ شيءٍ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>⚖️ الاعتدال (I'tidal)</h4>
+                        <p>الاستقامةُ على الطريقِ المستقيمِ دونَ ميلٍ إلى يمينٍ أو شمالٍ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🤝 التسامح (Tasamuh)</h4>
+                        <p>السماحةُ في التعاملِ معَ الآخرينَ وقبولُ الاختلافِ في إطارِ الثوابتِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🔄 التوازن (Tawazun)</h4>
+                        <p>التوازنُ بينَ الروحِ والجسدِ، وبينَ الدنيا والآخرةِ، وبينَ الفردِ والمجتمعِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>📚 العلمية (Ilmiyyah)</h4>
+                        <p>الاعتمادُ على العلمِ والبرهانِ في كلِّ أمرٍ دونَ تعصبٍ أو جهلٍ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🕊️ السلام (Silm)</h4>
+                        <p>نشرُ السلامِ والتعايشِ معَ جميعِ فئاتِ المجتمعِ.</p>
+                    </div>
+                </div>
+
+                <div class="principle-box">
+                    <strong>📌 مبدأ:</strong> الوسطيةُ ليستْ وسطاً هندسياً جامداً، بلْ هي منهجٌ حيٌّ يتعاملُ معَ الواقعِ بحكمةٍ ووعيٍ، ويأخذُ بالأفضلِ والأصلحِ في كلِّ حالةٍ، معَ الحفاظِ على الثوابتِ الشرعيةِ.
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_WASATHIYYAH">
+                    ▶🎬 عرض الفيديو: مفهوم الوسطية في الإسلام
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION C -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">ج</div>
+                <h2 class="section-title">دراسة حالة تطبيقية في المدرسة</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>في سياقِ المدرسةِ الثانويةِ الإسلاميةِ الدينيةِ "ليمو جوراي"، يتمُّ تطبيقُ مفاهيمِ الوسطيةِ من خلالِ:</p>
+
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>🌐 الحوار بين الأديان</h4>
+                        <p>تنظيمُ حواراتٍ بينَ الطلابِ وأتباعِ الأديانِ الأخرى في إطارِ الاحترامِ المتبادلِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🤲 الأنشطة الاجتماعية</h4>
+                        <p>المشاركةُ في أعمالِ البِرِّ والتطوعِ معَ جميعِ فئاتِ المجتمعِ دونَ تمييزٍ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>📖 المناهج المتوازنة</h4>
+                        <p>تدريسُ العلومِ الشرعيةِ والعلميةِ معاً في إطارٍ متكاملٍ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>💻 مكافحة التطرف الرقمي</h4>
+                        <p>تعليمُ الطلابِ كيفيةَ التعاملِ معَ المحتوى الرقميِّ ونقدِ الأفكارِ المتطرفةِ.</p>
+                    </div>
+                </div>
+
+                <div class="principle-box">
+                    <strong>📌 مبدأ:</strong> الوسطيةُ في المدرسةِ تعني تربيةَ الطلابِ على قبولِ الاختلافِ، ورفضِ الغلوِّ والتطرفِ، معَ الحفاظِ على الهويةِ الإسلاميةِ والقيمِ الثابتةِ.
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_CASE4">
+                    ▶🎬 عرض الفيديو: تطبيق الوسطية في المدرسة
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION D -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">د</div>
+                <h2 class="section-title">مقارنة بين الغلو والتفريط والوسطية</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>وفيما يلي مقارنةٌ جوهريةٌ بينَ المفاهيمِ الثلاثةِ في فهمِ الدينِ:</p>
+
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 25%;">الجانب</th>
+                            <th style="width: 25%;">الغلو (الإفراط)</th>
+                            <th style="width: 25%;">الوسطية (الاعتدال)</th>
+                            <th style="width: 25%;">التفريط (التقصير)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>التعريف</strong></td>
+                            <td>تجاوزُ الحدِّ في الدينِ</td>
+                            <td>الاستقامةُ على الحدِّ الوسطِ</td>
+                            <td>التقصيرُ في أداءِ الواجباتِ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الموقف من النصوص</strong></td>
+                            <td>التشددُ في التطبيقِ الحرفيِّ</td>
+                            <td>الفهمُ المتوازنُ معَ مراعاةِ المقاصدِ</td>
+                            <td>إهمالُ النصوصِ أو تأويلُها تأويلاً باطلاً</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الموقف من الآخرين</strong></td>
+                            <td>التكفيرُ والتبديعُ</td>
+                            <td>الاحترامُ والتسامحُ</td>
+                            <td>التساهلُ المفرطُ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الموقف من العصر</strong></td>
+                            <td>رفضُ كلِّ جديدٍ</td>
+                            <td>قبولُ ما لا يخالفُ الشرعَ</td>
+                            <td>قبولُ كلِّ جديدٍ دونَ تمييزٍ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>النتيجة</strong></td>
+                            <td>التطرفُ والإرهابُ</td>
+                            <td>السلامُ والاستقرارُ</td>
+                            <td>الضياعُ والانحلالُ</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_COMPARE4">
+                    ▶🎬 عرض الفيديو: المقارنة بين المفاهيم الثلاثة
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION E -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">هـ</div>
+                <h2 class="section-title">أهمية دراسة الوسطية للشباب</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>في عصرِ التحولاتِ المتسارعةِ، يزدادُ فهمُ الوسطيةِ في التعليمِ الإسلاميِّ أهميةً لأسبابٍ استراتيجيةٍ عدةٍ:</p>
+
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>🌐 تحديات العولمة</h4>
+                        <p>يجب على الطلابِ الحفاظَ على الهويةِ الإسلاميةِ معَ التعاملِ معَ المجتمعاتِ المتعددةِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>💻 الثورة الرقمية</h4>
+                        <p>يتطلب العصرُ الرقميُّ وعياً بمخاطرِ التطرفِ الإلكترونيِّ والإعلامِ المضللِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🎯 حماية الشباب</h4>
+                        <p>يحتاج جيلُ زد وألفا إلى حصانةٍ فكريةٍ ضدَّ الأفكارِ المتطرفةِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>👨‍🎓 بناء الشخصية</h4>
+                        <p>الوسطيةُ تبني شخصيةً متوازنةً قادرةً على التعاملِ معَ التحدياتِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🏛️ السلم الاجتماعي</h4>
+                        <p>الوسطيةُ أساسُ السلمِ الأهليِّ والتعايشِ بينَ فئاتِ المجتمعِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🕌 رسالة الإسلام</h4>
+                        <p>الوسطيةُ تجسيدٌ لرسالةِ الإسلامِ رحمةً للعالمينَ.</p>
+                    </div>
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_URGENCY4">
+                    ▶🎬 عرض الفيديو: أهمية الوسطية للشباب
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION F -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">و</div>
+                <h2 class="section-title">نقاط مهمة للاختبار</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="principle-box">
+                    <strong>◆ النقاط المهمة للاختبار:</strong>
+                    <ul style="padding-right: 1.5rem; line-height: 2; margin-top: 1rem;">
+                        <li>فهمُ معنى "أمةً وسطاً" وأبعادِه اللغويةِ والشرعيةِ.</li>
+                        <li>إتقانُ سببِ نزولِ الآيةِ المتعلقِ بتحويلِ القبلةِ.</li>
+                        <li>حفظُ أسماءِ الصحابةِ الذينَ ماتوا قبلَ تحويلِ القبلةِ.</li>
+                        <li>فهمُ الفرقِ بينَ الغلوِّ والتفريطِ والوسطيةِ.</li>
+                        <li>إتقانُ مفاهيمِ التوسطِ والاعتدالِ والتسامحِ والتوازنِ.</li>
+                        <li>القدرةُ على تطبيقِ الوسطيةِ في السياقِ المدرسيِّ.</li>
+                        <li>فهمُ تطبيقِ البقاعيِّ لعلمِ المناسبةِ في الآيةِ.</li>
+                        <li>إدراكُ المقاصدِ القرآنيةِ من وصفِ الأمةِ بالوسطيةِ.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION G -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">ز</div>
+                <h2 class="section-title">المرجعية والتوثيق العلمي</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>اعتمد هذا الفصلُ على المصادرِ التاليةِ في تفسيرِ الآيةِ وعلومِ القرآنِ:</p>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li><strong>ابن كثير:</strong> تفسير القرآن العظيم (الرياض: دار طيبة، ١٩٩٩).</li>
+                    <li><strong>وهبة الزحيلي:</strong> التفسير المنير (دمشق: دار الفكر، ٢٠١٤).</li>
+                    <li><strong>أبو بكر جابر الجزائري:</strong> أيسر التفاسير لكلام العلي الكبير (١٩٩٠).</li>
+                    <li><strong>محمد علي الصابوني:</strong> صفوة التفاسير (القاهرة: دار الصابوني، ١٩٩٧).</li>
+                    <li><strong>الطبري:</strong> جامع البيان عن تأويل آي القرآن (القاهرة: دار هجر، ٢٠٠١).</li>
+                    <li><strong>القرطبي:</strong> الجامع لأحكام القرآن (القاهرة: دار الكتب المصرية، ١٩٩٣).</li>
+                    <li><strong>البقاعي:</strong> نظم الدرر في تناسب الآيات والسور (بيروت: دار الكتب العلمية، ٢٠١١).</li>
+                    <li><strong>أحمد مصطفى المراغي:</strong> تفسير المراغي (بيروت: دار الكتب العلمية، ٢٠١٥).</li>
+                    <li><strong>الواحدي:</strong> أسباب النزول (بيروت: دار الكتب العلمية، ١٩٩١).</li>
+                </ul>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_REFERENCES4">
+                    ▶🎬 عرض الفيديو: مصادر التفسير وعلوم القرآن
+                </button>
+            </div>
+        </div>
+
+        <!-- KEYWORDS -->
+        <div class="keywords-section">
+            <h3 class="keywords-title">◆ الكلمات المفتاحية لهذا الفصل</h3>
+            <div class="keywords-list">
+                <span class="keyword-tag">الوسطية</span>
+                <span class="keyword-tag">أمة وسطاً</span>
+                <span class="keyword-tag">تحويل القبلة</span>
+                <span class="keyword-tag">الغلو</span>
+                <span class="keyword-tag">التفريط</span>
+                <span class="keyword-tag">الاعتدال</span>
+                <span class="keyword-tag">التسامح</span>
+                <span class="keyword-tag">التوازن</span>
+                <span class="keyword-tag">الشهادة على الناس</span>
+                <span class="keyword-tag">أسباب النزول</span>
+                <span class="keyword-tag">المناسبة</span>
+                <span class="keyword-tag">المنطوق</span>
+                <span class="keyword-tag">المقاصد الشرعية</span>
+                <span class="keyword-tag">البيقعي</span>
+                <span class="keyword-tag">نظم الدرر</span>
+            </div>
+        </div>
+
+        <!-- QURAN VERSE -->
+        <div class="verse-section">
+            <div class="quran-text">
+                ٱدۡعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلۡحِكۡمَةِ وَٱلۡمَوۡعِظَةِ ٱلۡحَسَنَةِۖ وَجَٰدِلۡهُم بِٱلَّتِي هِيَ أَحۡسَنُۚ
+            </div>
+            <p class="verse-translation">"ادعُ إلى سبيلِ ربِّك بالحكمةِ والموعظةِ الحسنةِ، وجادلْهم بالتي هي أحسنُ."</p>
+            <p class="verse-reference">— سورة النحل [١٦]: ١٢٥</p>
+        </div>
+
+        <!-- QUIZ CTA -->
+        <div class="quiz-cta">
+            <h3>📝 اختبر فهمك</h3>
+            <p>بعد دراسةِ الفصلِ الرابعِ، قِسْ فهمَك من خلالِ الاختبارِ التكوينيِّ المُعَدِّ. أجبْ عن الأسئلةِ باختيارِ الإجابةِ الصحيحةِ.</p>
+            <a href="uji-formatif-4.html" class="quiz-btn">📝 اتبع الاختبار التكويني للفصل الرابع ←</a>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="chapter-nav">
+            <a href="3.html" class="nav-btn prev">
+                <div>
+                    <span class="nav-label">→ العودة</span>
+                    <span class="nav-title">الفصل الثالث: وجوب الدعوة</span>
+                </div>
+            </a>
+            <a href="5.html" class="nav-btn next">
+                <div>
+                    <span class="nav-label">التالي ←</span>
+                    <span class="nav-title">الفصل الخامس: الإحساس والشعور بالمسؤولية</span>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- VIDEO MODAL -->
+    <div id="videoModal" class="modal" onclick="closeVideoModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-modal" onclick="closeVideoModal()">&times;</span>
+            <iframe id="videoFrame" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>تفسير متكامل مع علوم القرآن</h3>
+        <p style="font-size: 1.1rem;">يوسري يالدي | المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</p>
+        <p style="font-family: 'Tajawal', sans-serif; font-size: 0.9rem; color: #a8b2d1; margin-top: 0.5rem;">
+            كتاب دراسي للطلاب ومعلمي التربية الإسلامية · جميع الحقوق محفوظة بموجب القانون
+        </p>
+        <p style="margin-top: 1rem;">
+            <a href="mailto:yusriyaldi@gmail.com">yusriyaldi@gmail.com</a>
+        </p>
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: #5a6a8a;">
+            © ٢٠٢٦ · حقوق الطبع والنشر محفوظة
+        </p>
+    </footer>
+
+    <script>
+        // Toggle Section (Accordion)
+        function toggleSection(header) {
+            const card = header.parentElement;
+            card.classList.toggle('active');
+        }
+
+        // Video Modal
+        function openVideoModal(button) {
+            const videoLink = button.getAttribute('data-video-link');
+            const modal = document.getElementById('videoModal');
+            const videoFrame = document.getElementById('videoFrame');
+            
+            videoFrame.src = videoLink + "?autoplay=1";
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideoModal(event) {
+            if (!event || event.target.id === 'videoModal' || event.target.className === 'close-modal') {
+                const modal = document.getElementById('videoModal');
+                const videoFrame = document.getElementById('videoFrame');
+                
+                videoFrame.src = "";
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

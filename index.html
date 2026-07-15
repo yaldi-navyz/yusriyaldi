@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفسير متكامل مع علوم القرآن - يسري يالدي</title>
+    
+    <!-- Google Fonts: Amiri (Traditional Arabic Luxury) & Tajawal (Modern Arabic Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- متغيرات الألوان والتصميم الفاخر --- */
+        :root {
+            --navy-deep: #0a192f;
+            --navy-light: #112240;
+            --gold-primary: #d4af37;
+            --gold-light: #f3e5ab;
+            --cream: #f8f5f2;
+            --text-dark: #1a1a1a;
+            --text-muted: #4a4a4a;
+            --shadow-soft: 0 10px 30px -10px rgba(10, 25, 47, 0.15);
+            --shadow-gold: 0 10px 30px -10px rgba(212, 175, 55, 0.3);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 2.0; /* مسافة أسطر أوسع للغة العربية */
+            font-size: 1.15rem;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+
+        .modern-text {
+            font-family: 'Tajawal', sans-serif; /* للنصوص الوظيفية الصغيرة */
+        }
+
+        /* --- HEADER & HERO SECTION --- */
+        header {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 3px solid var(--gold-primary);
+        }
+
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .book-showcase {
+            position: relative;
+            text-align: center;
+        }
+
+        /* SCRIPT PLACEHOLDER غلاف الكتاب */
+        .book-cover {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 8px;
+            box-shadow: var(--shadow-gold);
+            border: 2px solid var(--gold-primary);
+            transition: transform 0.4s ease;
+        }
+
+        .book-cover:hover { transform: translateY(-10px) scale(1.02); }
+
+        .author-section {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        /* SCRIPT PLACEHOLDER صورة المؤلف */
+        .author-photo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--gold-primary);
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            color: var(--gold-primary);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.3rem;
+            color: var(--gold-light);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .meta-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            font-size: 1rem;
+            color: #a8b2d1;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .meta-info a { color: var(--gold-primary); text-decoration: none; }
+
+        /* --- CHAPTERS SECTION --- */
+        .section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 3rem;
+            position: relative;
+            display: inline-block;
+            right: 50%;
+            transform: translateX(50%);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--gold-primary);
+            margin: 1rem auto 0;
+        }
+
+        .chapters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .chapter-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            border-top: 4px solid var(--gold-primary);
+            transition: all 0.3s ease;
+            position: relative;
+            text-align: right;
+        }
+
+        .chapter-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .chapter-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--navy-deep);
+        }
+
+        .chapter-card .arabic-title {
+            font-size: 1.8rem;
+            color: var(--gold-primary);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .chapter-link {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.8rem 1.8rem;
+            background: var(--navy-deep);
+            color: var(--gold-primary);
+            text-decoration: none;
+            border-radius: 4px;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transition: background 0.3s;
+        }
+
+        .chapter-link:hover { background: var(--gold-primary); color: var(--navy-deep); }
+
+        .exam-badge {
+            position: absolute;
+            top: -12px;
+            left: 20px; /* تم التغيير لليسار بسبب RTL */
+            background: var(--gold-primary);
+            color: var(--navy-deep);
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            font-family: 'Tajawal', sans-serif;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* --- DETAILED CONTENT --- */
+        .content-detail {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .content-detail h3 {
+            color: var(--navy-deep);
+            border-right: 4px solid var(--gold-primary); /* تم التغيير لليمين بسبب RTL */
+            border-left: none;
+            padding-right: 1rem;
+            padding-left: 0;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .case-study {
+            background: var(--cream);
+            border-right: 4px solid var(--navy-deep); /* تم التغيير لليمين بسبب RTL */
+            border-left: none;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 8px 0 0 8px;
+        }
+
+        .case-study strong { color: var(--navy-deep); }
+
+        /* --- VIDEO BUTTON SCRIPT COMPONENT --- */
+        .video-topic-container {
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .btn-luxury-video {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #c0392b, #e74c3c);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-luxury-video:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(231, 76, 60, 0.6);
+        }
+
+        /* --- COMPARATIVE TABLE --- */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: white;
+            box-shadow: var(--shadow-soft);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: var(--navy-deep);
+            color: var(--gold-primary);
+            padding: 1.5rem;
+            text-align: right;
+            font-family: 'Amiri', serif;
+            font-size: 1.2rem;
+        }
+
+        .comparison-table td {
+            padding: 1.5rem;
+            border-bottom: 1px solid #eee;
+            color: var(--text-muted);
+            text-align: right;
+        }
+
+        .comparison-table tr:last-child td { border-bottom: none; }
+        .comparison-table tr:hover td { background: var(--cream); }
+
+        /* --- REFERENCES --- */
+        .references-list {
+            list-style: none;
+            counter-reset: ref-counter;
+        }
+
+        .references-list li {
+            position: relative;
+            padding-right: 3rem; /* تم التغيير لليمين بسبب RTL */
+            padding-left: 0;
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+        }
+
+        .references-list li::before {
+            counter-increment: ref-counter;
+            content: "[" counter(ref-counter) "]";
+            position: absolute;
+            right: 0; /* تم التغيير لليمين بسبب RTL */
+            left: auto;
+            color: var(--gold-primary);
+            font-weight: bold;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        /* --- MODAL VIDEO --- */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            right: 0; /* تم التغيير لليمين بسبب RTL */
+            left: auto;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(10, 25, 47, 0.95);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            position: relative;
+            width: 80%;
+            max-width: 900px;
+            aspect-ratio: 16/9;
+            background: #000;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid var(--gold-primary);
+        }
+
+        .modal-content iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: -40px;
+            left: 0; /* تم التغيير لليسار بسبب RTL */
+            right: auto;
+            color: var(--gold-primary);
+            font-size: 2.5rem;
+            cursor: pointer;
+            font-weight: bold;
+            line-height: 1;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--navy-deep);
+            color: var(--cream);
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+            border-top: 3px solid var(--gold-primary);
+        }
+
+        @media (max-width: 768px) {
+            .hero { grid-template-columns: 1fr; text-align: center; }
+            .author-section { justify-content: center; flex-direction: column; text-align: center; }
+            .hero-content h1 { font-size: 2.2rem; }
+            .section-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div style="font-family: 'Amiri', serif; font-size: 1.3rem; letter-spacing: 1px; color: var(--gold-primary);">
+            أعمال أكاديمية وإسلامية رصينة
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="book-showcase">
+            <!-- PANDUAN: Ganti file ini dengan cover buku Anda yang sebenarnya -->
+            <img src="cover-buku.png" alt="غلاف كتاب تفسير متكامل مع علوم القرآن" class="book-cover" onerror="this.src='https://via.placeholder.com/350x500/0a192f/d4af37?text=cover-buku.png'">
+            
+            <div class="author-section">
+                <!-- PANDUAN: Ganti file ini dengan foto penulis yang sebenarnya -->
+                <img src="photo-penulis.jpg" alt="صورة المؤلف يسري يالدي" class="author-photo" onerror="this.src='https://via.placeholder.com/100x100/d4af37/0a192f?text=Photo'">
+                <div style="text-align: right;">
+                    <div style="color: var(--gold-primary); font-weight: 700; font-size: 0.9rem; font-family: 'Tajawal', sans-serif;">المؤلف</div>
+                    <div style="font-size: 1.4rem; font-weight: bold;">يسري يالدي</div>
+                    <div style="font-size: 0.9rem; color: #a8b2d1; font-family: 'Tajawal', sans-serif;">المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1>تَفْسِيرٌ مُتَكَامِلٌ<br>مَعَ عُلُومِ الْقُرْآنِ</h1>
+            <p class="subtitle">دمجُ علومِ القرآنِ الكريمِ لبناءِ جيلٍ شابٍّ يتسمُ بالعدلِ والصدقِ والاعتدالِ في الفكرِ والسلوكِ.</p>
+            
+            <div class="meta-info">
+                <p><strong>المؤسسة:</strong> المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</p>
+                <p><strong>للتواصل مع المؤلف:</strong> <a href="mailto:yusriyaldi@gmail.com">yusriyaldi@gmail.com</a></p>
+                <p><strong>سنة الإصدار:</strong> أحدث طبعة منقحة (2026)</p>
+            </div>
+
+            <div style="margin-top: 2rem;">
+                <a href="#daftar-bab" class="chapter-link" style="background: var(--gold-primary); color: var(--navy-deep); font-size: 1.1rem;">استكشف محتوى الكتاب</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DAFTAR BAB -->
+    <section id="daftar-bab" class="section">
+        <h2 class="section-title">هيكلة الفصول والتقييم</h2>
+        <div class="chapters-grid">
+            <!-- Bab 1 -->
+            <div class="chapter-card">
+                <div class="arabic-title">العدل والصدق</div>
+                <h3>الفصل الأول: العدل والصدق</h3>
+                <p>فونداسي utama أخلاقيات الإسلام في القرآن الكريم (سورة المائدة: 8-10، النحل: 90-92).</p>
+                <a href="1.html" target="_blank" class="chapter-link">قراءة الفصل الأول ←</a>
+            </div>
+
+            <!-- Bab 2 -->
+            <div class="chapter-card">
+                <div class="arabic-title">بناء الشخصية والأسرة</div>
+                <h3>الفصل الثاني: بناء الشخصية والأسرة</h3>
+                <p>الأسرة باعتبارها المدرسة الأولى لصنع الحضارة (سورة النساء: 9، البقرة: 44-45).</p>
+                <a href="2.html" target="_blank" class="chapter-link">قراءة الفصل الثاني ←</a>
+            </div>
+
+            <!-- Bab 3 -->
+            <div class="chapter-card">
+                <div class="arabic-title">وجوب الدعوة</div>
+                <h3>الفصل الثالث: وجوب الدعوة</h3>
+                <p>الدعوة بالحكمة في العصر الرقمي والتحديات المعاصرة (سورة الشعراء: 214-216).</p>
+                <a href="3.html" target="_blank" class="chapter-link">قراءة الفصل الثالث ←</a>
+            </div>
+
+            <!-- Bab 4 -->
+            <div class="chapter-card">
+                <div class="arabic-title">التوسط في الدين لجيل الشباب</div>
+                <h3>الفصل الرابع: التوسط في الدين</h3>
+                <p>الاعتدال والوسطية للطلاب في المدارس الدينية (سورة البقرة: 143).</p>
+                <a href="4.html" target="_blank" class="chapter-link">قراءة الفصل الرابع ←</a>
+            </div>
+
+            <!-- Bab 5 -->
+            <div class="chapter-card">
+                <div class="arabic-title">الإحساس والشعور بالمسؤولية</div>
+                <h3>الفصل الخامس: الشعور بالمسؤولية</h3>
+                <p>حماية النفس والأهل من نار جهنم (سورة التحريم: 6، طه: 132).</p>
+                <a href="5.html" target="_blank" class="chapter-link">قراءة الفصل الخامس ←</a>
+            </div>
+
+            <!-- Bab 6 -->
+            <div class="chapter-card">
+                <div class="arabic-title">الجهاد في سبيل الله</div>
+                <h3>الفصل السادس: الجهاد في سبيل الله</h3>
+                <p>معنى الجهاد المعاصر: مجاهدة الهوى والجهل.</p>
+                <a href="6.html" target="_blank" class="chapter-link">قراءة الفصل السادس ←</a>
+            </div>
+
+            <!-- Bab 8 (UTS) -->
+            <div class="chapter-card" style="border-top-color: var(--navy-deep);">
+                <span class="exam-badge">تقييم أكاديمي</span>
+                <h3>الفصل الثامن: امتحان منتصف الفصل الدراسي</h3>
+                <p>تقييم شامل للفهم المتكامل لعلوم القرآن والتفسير الموضوعي للفصول من الأول إلى الرابع.</p>
+                <a href="8.html" target="_blank" class="chapter-link">الدخول إلى الامتحان ←</a>
+            </div>
+
+            <!-- Bab 16 (UAS) -->
+            <div class="chapter-card" style="border-top-color: var(--navy-deep);">
+                <span class="exam-badge">تقييم نهائي</span>
+                <h3>الفصل السادس عشر: امتحان نهاية الفصل الدراسي</h3>
+                <p>تقييم نهائي لمدى استيعاب ودمج قيم العدل، والأسرة، والدعوة، والاعتدال، والجهاد.</p>
+                <a href="16.html" target="_blank" class="chapter-link">الدخول إلى التقييم النهائي ←</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- JABARAN ISI BUKU -->
+    <section class="section" style="background: var(--cream);">
+        <h2 class="section-title">شرح مُفصَّل ودراسات حالة</h2>
+
+        <!-- Detail Bab 1 -->
+        <div class="content-detail">
+            <h3>الفصل الأول: العدل والصدق</h3>
+            <p>
+                يُعد مفهوما "العدل" و"الصدق" ركيزتين أساسيتين في الأخلاق الإسلامية، ولا يقتصران على الجانب القانوني الإيجابي فحسب، بل يمتدان ليشملا الأبعاد الكونية والاجتماعية. في القرآن الكريم، يُقام العدل دون تحيز أو تدخل أو تمييز، حتى مع من نبغضهم. يدمج هذا الفصل علوم القرآن مثل "أسباب النزول" و"المناسبات" لتوضيح كيف تعزز هذه العلوم المطالبة بإقامة العدل، بينما يساعد "علم غريب القرآن" في فهم عمق مصطلحات مثل "قوامين" و"قسط".
+            </p>
+            
+            <div class="case-study">
+                <strong>مثال ودراسة حالة واقعية:</strong> تطبيق النزاهة الأكاديمية في المدرسة الثانوية الإسلامية الدينية "ليمو جوراي". يُعلَّم الطلاب الصدق في الامتحانات والعدل في العمل ضمن مجلس طلاب المدرسة. يتم حل حالات النزاع بين الطلاب من خلال الوساطة القائمة على تفسير الآية 9 من سورة الحجرات، مما يثبت أن التفسير لا يقتصر على المنابر فحسب، بل يمتد إلى الفصول الدراسية.
+            </div>
+
+            <div class="video-topic-container">
+                <button class="btn-luxury-video" onclick="openVideoModal('https://www.youtube.com/embed/CONTOH_ID_VIDEO_BAB1')">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    شاهد الفيديو: مفهوم العدل في تفسير المراغي
+                </button>
+            </div>
+        </div>
+
+        <!-- Detail Bab 2 -->
+        <div class="content-detail">
+            <h3>الفصل الثاني: بناء الشخصية والأسرة</h3>
+            <p>
+                تُعد الأسرة "المدرسة الأولى" في الإسلام. يبدأ بناء الشخصية من خلال قدوة الوالدين والتواصل القائم على المودة والقول السديد. يدمج هذا الفصل علم "الناسخ والمنسوخ" و"المكي والمدني" لإظهار تطور الأحكام الأسرية في القرآن، من المرحلة المكية التي ركزت على تأسيس العقيدة الأسرية، إلى المرحلة المدنية التي فصلت أحكام الميراث والزواج.
+            </p>
+            
+            <div class="case-study">
+                <strong>مثال ودراسة حالة واقعية:</strong> برنامج "الأسرة القرآنية" في البيئة المدرسية، حيث يبرم الآباء والأبناء التزاماً مشتركاً لقراءة ومناقشة تفسير آيات الأسرة أسبوعياً. أظهرت دراسات الحالة انخفاضاً ملحوظاً في انحراف الأحداث في المجتمعات التي تطبق مناقشات تفسير الأسرة بانتظام.
+            </div>
+
+            <div class="video-topic-container">
+                <button class="btn-luxury-video" onclick="openVideoModal('https://www.youtube.com/embed/CONTOH_ID_VIDEO_BAB2')">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    شاهد الفيديو: بناء الأسرة السكينة والمودة والرحمة
+                </button>
+            </div>
+        </div>
+
+        <!-- Detail Bab 3 -->
+        <div class="content-detail">
+            <h3>الفصل الثالث: وجوب الدعوة</h3>
+            <p>
+                الدعوة ليست واجبا على العلماء فحسب، بل على كل مسلم حسب قدرته ("ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ"). في العصر الرقمي، تتطلب الدعوة معرفة جيدة بوسائل الإعلام وفهماً لـ "أسباب النزول" حتى لا تُقتطع الآيات لخدمة مصالح لحظية. يناقش هذا الفصل منهج "الدعوة بالحال" (بالأفعال الواقعية) الذي يُعد أكثر فعالية من "الدعوة بالمقال" (بالأقوال فقط) بين جيل الشباب.
+            </p>
+            
+            <div class="case-study">
+                <strong>مثال ودراسة حالة واقعية:</strong> مشروع طلاب المدرسة الثانوية الإسلامية الدينية "ليمو جوراي" في إنشاء محتوى بودكاست وفيديوهات قصيرة تشرح قيم علوم القرآن بلغة عصرية، وتتجنب خطاب الكراهية. نجاح حملة "الدعوة بالحسنى" التي انتشرت على وسائل التواصل الاجتماعي للمدرسة يُعد دليلاً على فعالية هذا المنهج.
+            </div>
+
+            <div class="video-topic-container">
+                <button class="btn-luxury-video" onclick="openVideoModal('https://www.youtube.com/embed/CONTOH_ID_VIDEO_BAB3')">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    شاهد الفيديو: استراتيجيات الدعوة الرقمية في عصر الألفية
+                </button>
+            </div>
+        </div>
+
+        <!-- Detail Bab 4 -->
+        <div class="content-detail">
+            <h3>الفصل الرابع: التوسط في الدين</h3>
+            <p>
+                مفهوم "الوسطية" هو جوهر تعاليم الإسلام، كما ورد في قوله تعالى: ﴿وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا﴾. يجب تحصين جيل الشباب في المدارس الدينية من الفكر المتطرف (الغلو) والفكر المتحرر المفرط (التفريط) من خلال منهج تفسيري سياقي وشامل. يتم التأكيد على مبادئ "التوسط"، و"الاعتدال"، و"التسامح" كدرع رئيسي للحماية.
+            </p>
+            
+            <div class="case-study">
+                <strong>مثال ودراسة حالة واقعية:</strong> حوار الأديان والأنشطة الاجتماعية المشتركة (مثل أعمال التطوع في دور العبادة الأخرى) التي بادرت بها طلاب المدرسة. هذا هو التطبيق العملي الحقيقي لتفسير آية "لَا إِكْرَاهَ فِي الدِّينِ" بفهمها الشمولي وليس الجزئي.
+            </div>
+
+            <div class="video-topic-container">
+                <button class="btn-luxury-video" onclick="openVideoModal('https://www.youtube.com/embed/CONTOH_ID_VIDEO_BAB4')">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    شاهد الفيديو: الوسطية: الرؤية الإسلامية للاعتدال الديني
+                </button>
+            </div>
+        </div>
+
+        <!-- Detail Bab 5 -->
+        <div class="content-detail">
+            <h3>الفصل الخامس: الإحساس والشعور بالمسؤولية</h3>
+            <p>
+                أمر "حماية أنفسكم وأهليكم من نار" هو قمة الشعور بالمسؤولية. يدمج هذا الفصل علم "أسباب النزول" لإظهار أن هذه الآية نزلت كرد فعل مباشر على مخاوف عمر بن الخطاب حول كيفية حماية الأسرة، والتي أصبحت مبدأً عالمياً في التربية الإسلامية.
+            </p>
+            
+            <div class="case-study">
+                <strong>مثال ودراسة حالة واقعية:</strong> برنامج "الإرشاد من قبل الأقران" في المدرسة، حيث يتم تدريب الطلاب كبار السن على مرافقة الطلاب الصغار الذين يمرون بأزمات هوية أو مشاكل أسرية، مما يطبق مبدأ الأمر بالمعروف والنهي عن المنكر بنهج مليء بالرحمة.
+            </div>
+
+            <div class="video-topic-container">
+                <button class="btn-luxury-video" onclick="openVideoModal('https://www.youtube.com/embed/CONTOH_ID_VIDEO_BAB5')">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    شاهد الفيديو: مسؤولية التربية في الأسرة
+                </button>
+            </div>
+        </div>
+
+        <!-- Detail Bab 6 -->
+        <div class="content-detail">
+            <h3>الفصل السادس: الجهاد في سبيل الله</h3>
+            <p>
+                الجهاد في السياق الحديث في المدارس الدينية يركز على "جهاد النفس" (مكافحة الهوى) و"جهاد العلم". يستخدم هذا الفصل علم "الناسخ والمنسوخ" و"أسباب النزول" لتصحيح الفهم بأن آيات الحرب لها سياق تاريخي محدد، ولا ينبغي تطبيقها بشكل عشوائي خارج سياق الدفاع المشروع عن النفس.
+            </p>
+            
+            <div class="case-study">
+                <strong>مثال ودراسة حالة واقعية:</strong> حملة "الجهاد ضد الشائعات" بين الطلاب، حيث يتم تعليمهم التحقق من المعلومات ("التبين"، سورة الحجرات: 6) قبل نشرها، كشكل من أشكال الجهاد الفكري في عصر المعلومات.
+            </div>
+
+            <div class="video-topic-container">
+                <button class="btn-luxury-video" onclick="openVideoModal('https://www.youtube.com/embed/CONTOH_ID_VIDEO_BAB6')">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    شاهد الفيديو: معنى الجهاد المعاصر في التعليم
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TABEL ANALISIS PERBANDINGAN -->
+    <section class="section">
+        <h2 class="section-title">تحليل مقارن للمناهج</h2>
+        <p style="text-align: center; margin-bottom: 2rem; color: var(--text-muted); font-family: 'Tajawal', sans-serif;">مقارنة بين منهج التفسير التقليدي العام ومنهج "التفسير المتكامل مع علوم القرآن" المقدم في هذا الكتاب.</p>
+        
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th style="width: 25%;">جانب التحليل</th>
+                    <th style="width: 37%;">التفسير التقليدي (العام)</th>
+                    <th style="width: 38%;">التفسير المتكامل مع علوم القرآن (هذا الكتاب)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>المنهجية</strong></td>
+                    <td>يميل إلى أن يكون حرفياً وجزئياً (تفسير الآية بمعزل عن سياقها الأوسع).</td>
+                    <td>شمولي، يدمج "أسباب النزول"، و"المناسبات"، والسياق الاجتماعي المعاصر.</td>
+                </tr>
+                <tr>
+                    <td><strong>التوظيف السياقي</strong></td>
+                    <td>قد يكون جامداً في تطبيق الأحكام التاريخية على الواقع المعاصر.</td>
+                    <td>ديناميكي؛ يفصل بين القيم الثابتة والأشكال الإجرائية القابلة للتغيير.</td>
+                </tr>
+                <tr>
+                    <td><strong>الملاءمة لجيل الشباب</strong></td>
+                    <td>لغة كلاسيكية بحتة، يصعب على طلاب المدارس الثانوية استيعابها أحياناً.</td>
+                    <td>يستخدم دراسات حالة واقعية من بيئة المدرسة، ولغة عصرية، ودمج الوسائط الرقمية.</td>
+                </tr>
+                <tr>
+                    <td><strong>أسلوب التعلم</strong></td>
+                    <td>الحفظ والتلقين أحادي الاتجاه.</td>
+                    <td>التعلم القائم على حل المشكلات، وتحليل الحالات، والتأمل من خلال الفيديو.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- REFERENSI TERBARU -->
+    <section class="section" style="background: var(--navy-deep); color: var(--cream); border-radius: 12px; margin-bottom: 4rem;">
+        <h2 class="section-title" style="color: var(--gold-primary);">المراجع العلمية (أحدث وموثوقة)</h2>
+        <ul class="references-list" style="color: #a8b2d1; font-family: 'Tajawal', sans-serif;">
+            <li>الجزائري، أبو بكر جابر. (1990). <em>أيسر التفاسير لكلام العلي الكبير</em>. الرياض: مكتبة المعارف. (المرجع الأساسي للتفسير الميسر والمفهوم).</li>
+            <li>الزحيلي، وهبة. (2014). <em>التفسير المنير في العقيدة والشريعة والمنهج</em>. دمشق: دار الفكر. (تحليل معاصر شامل).</li>
+            <li>السعدي، عبد الرحمن بن ناصر. (2000). <em>تيسير الكريم الرحمن في تفسير كلام المنان</em>. الرياض: دار السلام. (التركيز على سهولة الفهم واستنباط الأحكام).</li>
+            <li>المراغي، أحمد مصطفى. (2015). <em>تفسير المراغي</em>. بيروت: دار الكتب العلمية. (تفسير يولي اهتماماً كبيراً للجانب العقلاني والسياقي).</li>
+            <li>ابن كثير، عماد الدين أبو الفداء. (1999). <em>تفسير القرآن العظيم</em>. الرياض: دار طيبة. (المرجع الموثوق للتفسير بالمأثور).</li>
+            <li>يالدي، يسري. (2026). <em>وحدة تعليمية لمادة التفسير المتكاملة مع علوم القرآن للمدارس الدينية</em>. بوكيتنغي: المدرسة الثانوية الإسلامية الدينية "ليمو جوراي". (وثيقة داخلية لتطوير المنهج الحديث).</li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3 style="color: var(--gold-primary); margin-bottom: 1rem; font-size: 1.8rem;">تَفْسِيرٌ مُتَكَامِلٌ مَعَ عُلُومِ الْقُرْآنِ</h3>
+        <p style="font-size: 1.2rem;">يسري يالدي | المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</p>
+        <p style="margin-top: 0.5rem; font-size: 1rem; color: #a8b2d1; font-family: 'Tajawal', sans-serif;">
+            البريد الإلكتروني: <a href="mailto:yusriyaldi@gmail.com" style="color: var(--gold-primary); text-decoration: none;">yusriyaldi@gmail.com</a>
+        </p>
+        <p style="margin-top: 2rem; font-size: 0.9rem; color: #5a6a8a; font-family: 'Tajawal', sans-serif;">
+            &copy; 2026 جميع الحقوق محفوظة. تم التطوير بمعايير التصميم العصري الأنيق والفاخر.
+        </p>
+    </footer>
+
+    <!-- MODAL VIDEO PLAYER -->
+    <div id="videoModal" class="modal" onclick="closeVideoModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-modal" onclick="closeVideoModal()">&times;</span>
+            <iframe id="videoFrame" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // SCRIPT UNTUK MENAMPILKAN VIDEO MODAL
+        // Cara mengganti link video: Ubah URL di dalam tanda kutip pada atribut onclick="openVideoModal('URL_ANDA')" di setiap tombol di atas.
+        // Pastikan URL adalah format "embed" YouTube (contoh: https://www.youtube.com/embed/VIDEO_ID)
+        function openVideoModal(videoUrl) {
+            const modal = document.getElementById('videoModal');
+            const videoFrame = document.getElementById('videoFrame');
+            
+            // Tambahkan parameter autoplay agar video langsung berputar
+            videoFrame.src = videoUrl + "?autoplay=1";
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden'; // Mencegah scroll background
+        }
+
+        function closeVideoModal(event) {
+            // Tutup modal jika yang diklik adalah area gelap (modal) atau tombol X
+            if (!event || event.target.id === 'videoModal' || event.target.className === 'close-modal') {
+                const modal = document.getElementById('videoModal');
+                const videoFrame = document.getElementById('videoFrame');
+                
+                videoFrame.src = ""; // Hentikan video
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto'; // Kembalikan scroll
+            }
+        }
+
+        // Smooth scrolling untuk navigasi internal
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

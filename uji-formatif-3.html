@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبار التكويني للفصل الثالث | تفسير متكامل مع علوم القرآن</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy-deep: #0a192f;
+            --navy-light: #112240;
+            --gold-primary: #d4af37;
+            --gold-light: #f3e5ab;
+            --cream: #f8f5f2;
+            --text-dark: #1a1a1a;
+            --text-muted: #4a4a4a;
+            --shadow-soft: 0 10px 30px -10px rgba(10, 25, 47, 0.15);
+            --shadow-gold: 0 10px 30px -10px rgba(212, 175, 55, 0.3);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 2.0;
+            font-size: 1.15rem;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Amiri', serif;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 1.5rem 2rem;
+            border-bottom: 3px solid var(--gold-primary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .back-link {
+            color: var(--gold-light);
+            text-decoration: none;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.95rem;
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--gold-primary);
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover { background: var(--gold-primary); color: var(--navy-deep); }
+
+        .book-title {
+            color: var(--gold-primary);
+            font-size: 1.2rem;
+            font-family: 'Amiri', serif;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-bottom: 3px solid var(--gold-primary);
+        }
+
+        .hero h1 {
+            color: var(--gold-primary);
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .hero .subtitle {
+            color: var(--gold-light);
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+
+        /* CONTAINER */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        /* QUIZ SECTION */
+        .quiz-section {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            border-top: 4px solid var(--navy-deep);
+        }
+
+        .quiz-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .quiz-header h2 {
+            color: var(--navy-deep);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .student-info-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px dashed #ccc;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            color: var(--navy-deep);
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+        }
+
+        .question-card {
+            background: var(--cream);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-right: 4px solid var(--gold-primary);
+        }
+
+        .question-text {
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: var(--navy-deep);
+            font-size: 1.1rem;
+        }
+
+        .options label {
+            display: block;
+            padding: 0.8rem;
+            margin-bottom: 0.5rem;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .options label:hover { background: #eef2f7; }
+        .options input[type="radio"] { margin-left: 10px; }
+
+        .btn-submit {
+            background: var(--navy-deep);
+            color: var(--gold-primary);
+            border: none;
+            padding: 1rem 3rem;
+            font-size: 1.2rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            display: block;
+            margin: 2rem auto 0;
+            transition: transform 0.2s;
+        }
+
+        .btn-submit:hover { transform: scale(1.05); background: var(--gold-primary); color: var(--navy-deep); }
+
+        .result-box {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+            background: var(--navy-deep);
+            color: white;
+            border-radius: 12px;
+            margin-top: 2rem;
+        }
+
+        .score-display {
+            font-size: 3rem;
+            color: var(--gold-primary);
+            font-weight: bold;
+            font-family: 'Amiri', serif;
+        }
+
+        /* NAVIGATION */
+        .chapter-nav {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-decoration: none;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid transparent;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-btn:hover {
+            border-color: var(--gold-primary);
+            transform: translateY(-3px);
+        }
+
+        .nav-btn .nav-label {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .nav-btn .nav-title {
+            color: var(--navy-deep);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--navy-deep);
+            color: var(--cream);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 3px solid var(--gold-primary);
+            margin-top: 4rem;
+        }
+
+        footer h3 { color: var(--gold-primary); margin-bottom: 1rem; }
+        footer a { color: var(--gold-primary); text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.6rem; }
+            .student-info-form { grid-template-columns: 1fr; }
+            .header-content { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="back-link">→ قائمة المحتويات</a>
+            <div class="book-title">تفسير متكامل مع علوم القرآن</div>
+            <a href="3.html" class="back-link">→ العودة للفصل الثالث</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>📝 الاختبار التكويني للفصل الثالث</h1>
+        <p class="subtitle">وجوب الدعوة · سورة الشعراء ٢١٤-٢١٦ · سورة الحجر ٩٤-٩٦</p>
+    </section>
+
+    <div class="container">
+
+        <div class="quiz-section">
+            <div class="quiz-header">
+                <h2>اختبر فهمك</h2>
+                <p style="font-family: 'Tajawal', sans-serif; color: var(--text-muted);">يرجى تعبئة البيانات التالية قبل بدء الاختبار</p>
+            </div>
+
+            <div class="student-info-form">
+                <div class="form-group">
+                    <label for="studentName">اسم الطالب الكامل:</label>
+                    <input type="text" id="studentName" placeholder="اكتب اسمك هنا...">
+                </div>
+                <div class="form-group">
+                    <label for="studentNIS">رقم التسجيل الوطني (NIS):</label>
+                    <input type="number" id="studentNIS" placeholder="مثال: 12345678">
+                </div>
+            </div>
+
+            <form id="formatifForm">
+                <!-- Soal 1 -->
+                <div class="question-card">
+                    <p class="question-text">١. ما المقصود بـ "عشيرتك الأقربين" في قوله تعالى: {وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ}؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="a"> جميع قبائل العرب</label>
+                        <label><input type="radio" name="q1" value="b"> بنو هاشم وبنو عبد المطلب</label>
+                        <label><input type="radio" name="q1" value="c"> أهل المدينة فقط</label>
+                        <label><input type="radio" name="q1" value="d"> الصحابة فقط</label>
+                    </div>
+                </div>
+
+                <!-- Soal 2 -->
+                <div class="question-card">
+                    <p class="question-text">٢. ما معنى "اخفض جناحك" في سياق الدعوة؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="a"> تعظيم النفس ورفع الصوت</label>
+                        <label><input type="radio" name="q2" value="b"> ألن جانبك وتواضع للمؤمنين</label>
+                        <label><input type="radio" name="q2" value="c"> القسوة على الأتباع</label>
+                        <label><input type="radio" name="q2" value="d"> ترك الدعوة نهائياً</label>
+                    </div>
+                </div>
+
+                <!-- Soal 3 -->
+                <div class="question-card">
+                    <p class="question-text">٣. لماذا أمر النبي ﷺ بإنذار أقاربه أولاً؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="a"> للمحاباة واللطف معهم</label>
+                        <label><input type="radio" name="q3" value="b"> لضمان عدم المحاباة والعدالة في الدعوة</label>
+                        <label><input type="radio" name="q3" value="c"> لجعل الدعوة سرية</label>
+                        <label><input type="radio" name="q3" value="d"> لتخويفهم فقط</label>
+                    </div>
+                </div>
+
+                <!-- Soal 4 -->
+                <div class="question-card">
+                    <p class="question-text">٤. ما معنى "فَاصْدَعْ بِمَا تُؤْمَرُ" في سورة الحجر؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q4" value="a"> اجعل دعوتك سرية</label>
+                        <label><input type="radio" name="q4" value="b"> أجهر بالدعوة التي أمرت بها</label>
+                        <label><input type="radio" name="q4" value="c"> توقف عن الدعوة</label>
+                        <label><input type="radio" name="q4" value="d"> تجادل في الدعوة</label>
+                    </div>
+                </div>
+
+                <!-- Soal 5 -->
+                <div class="question-card">
+                    <p class="question-text">٥. من هم "المستهزئون" الذين كفاهم الله في سورة الحجر؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q5" value="a"> المسلمون الأوائل</label>
+                        <label><input type="radio" name="q5" value="b"> المشركون من قريش كالوليد بن المغيرة والعاص بن وائل</label>
+                        <label><input type="radio" name="q5" value="c"> الأنبياء السابقون</label>
+                        <label><input type="radio" name="q5" value="d"> الصحابة</label>
+                    </div>
+                </div>
+
+                <!-- Soal 6 -->
+                <div class="question-card">
+                    <p class="question-text">٦. ما نوع السورة التي تنتمي إليها آيات الشعراء ٢١٤-٢١٦؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q6" value="a"> مدنية</label>
+                        <label><input type="radio" name="q6" value="b"> مكية</label>
+                        <label><input type="radio" name="q6" value="c"> مختلطة</label>
+                        <label><input type="radio" name="q6" value="d"> غير محددة</label>
+                    </div>
+                </div>
+
+                <!-- Soal 7 -->
+                <div class="question-card">
+                    <p class="question-text">٧. ما سبب نزول آية {وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ}؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q7" value="a"> لتحكيم العدالة بين القبائل</label>
+                        <label><input type="radio" name="q7" value="b"> لإنذار الأقارب من قريش وبداية الدعوة الجهرية</label>
+                        <label><input type="radio" name="q7" value="c"> لتحريم الشرك</label>
+                        <label><input type="radio" name="q7" value="d"> للثناء على الصحابة</label>
+                    </div>
+                </div>
+
+                <!-- Soal 8 -->
+                <div class="question-card">
+                    <p class="question-text">٨. ماذا يعني "فَقُلْ إِنِّي بَرِيءٌ مِّمَّا تَعْمَلُونَ"؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q8" value="a"> أن النبي يوافقهم على الشرك</label>
+                        <label><input type="radio" name="q8" value="b"> البراءة من عبادة غير الله والشرك</label>
+                        <label><input type="radio" name="q8" value="c"> ترك الدعوة نهائياً</label>
+                        <label><input type="radio" name="q8" value="d"> الصمت عن الحق</label>
+                    </div>
+                </div>
+
+                <!-- Soal 9 -->
+                <div class="question-card">
+                    <p class="question-text">٩. ما الحكمة من الجمع بين إنذار الأقربين وخفض الجناح للمؤمنين؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q9" value="a"> التناقض في الدعوة</label>
+                        <label><input type="radio" name="q9" value="b"> التدرج في الدعوة: الشدة مع المعارضين واللين مع المؤمنين</label>
+                        <label><input type="radio" name="q9" value="c"> ضعف الدعوة</label>
+                        <label><input type="radio" name="q9" value="d"> عدم أهمية الأقارب</label>
+                    </div>
+                </div>
+
+                <!-- Soal 10 -->
+                <div class="question-card">
+                    <p class="question-text">١٠. ما التطبيق المعاصر لآيات وجوب الدعوة في المدرسة؟</p>
+                    <div class="options">
+                        <label><input type="radio" name="q10" value="a"> ترك الدعوة نهائياً</label>
+                        <label><input type="radio" name="q10" value="b"> البدء بدعوة الأقربين والأسرة، ثم الجهر بالحق مع التواضع مع الزملاء</label>
+                        <label><input type="radio" name="q10" value="c"> إجبار الآخرين على الإسلام</label>
+                        <label><input type="radio" name="q10" value="d"> السكوت عن المنكر</label>
+                    </div>
+                </div>
+
+                <button type="button" class="btn-submit" onclick="submitQuiz()">إرسال الإجابات وعرض النتيجة</button>
+            </form>
+
+            <div id="resultBox" class="result-box">
+                <h3>نتيجة الاختبار التكويني</h3>
+                <p id="studentResultInfo" style="font-family: 'Tajawal', sans-serif; margin-bottom: 1rem;"></p>
+                <div class="score-display" id="scoreValue">0 / 100</div>
+                <p id="feedbackText" style="margin-top: 1rem;"></p>
+                <button onclick="location.reload()" style="margin-top: 1rem; padding: 0.5rem 1rem; background: white; color: var(--navy-deep); border: none; border-radius: 4px; cursor: pointer; font-family: 'Tajawal', sans-serif; font-weight: bold;">إعادة الاختبار</button>
+            </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="chapter-nav">
+            <a href="3.html" class="nav-btn">
+                <div>
+                    <span class="nav-label">→ العودة</span>
+                    <span class="nav-title">إلى الفصل الثالث</span>
+                </div>
+            </a>
+            <a href="4.html" class="nav-btn">
+                <div>
+                    <span class="nav-label">التالي ←</span>
+                    <span class="nav-title">الفصل الرابع: التوسط في الدين</span>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>تفسير متكامل مع علوم القرآن</h3>
+        <p style="font-size: 1.1rem;">يوسري يالدي | المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</p>
+        <p style="font-family: 'Tajawal', sans-serif; font-size: 0.9rem; color: #a8b2d1; margin-top: 0.5rem;">
+            كتاب دراسي للطلاب ومعلمي التربية الإسلامية · جميع الحقوق محفوظة بموجب القانون
+        </p>
+        <p style="margin-top: 1rem;">
+            <a href="mailto:yusriyaldi@gmail.com">yusriyaldi@gmail.com</a>
+        </p>
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: #5a6a8a;">
+            © ٢٠٢٦ · حقوق الطبع والنشر محفوظة
+        </p>
+    </footer>
+
+    <script>
+        function submitQuiz() {
+            const name = document.getElementById('studentName').value.trim();
+            const nis = document.getElementById('studentNIS').value.trim();
+
+            if (name === "" || nis === "") {
+                alert("يرجى تعبئة اسم الطالب ورقم التسجيل (NIS) أولاً!");
+                return;
+            }
+
+            const answers = {
+                q1: 'b',
+                q2: 'b',
+                q3: 'b',
+                q4: 'b',
+                q5: 'b',
+                q6: 'b',
+                q7: 'b',
+                q8: 'b',
+                q9: 'b',
+                q10: 'b'
+            };
+
+            let score = 0;
+            const totalQuestions = 10;
+            const form = document.getElementById('formatifForm');
+            const formData = new FormData(form);
+
+            for (let [key, value] of Object.entries(answers)) {
+                if (formData.get(key) === value) {
+                    score++;
+                }
+            }
+
+            const finalScore = Math.round((score / totalQuestions) * 100);
+
+            const resultBox = document.getElementById('resultBox');
+            const studentInfo = document.getElementById('studentResultInfo');
+            const scoreValue = document.getElementById('scoreValue');
+            const feedback = document.getElementById('feedbackText');
+
+            form.style.display = 'none';
+            resultBox.style.display = 'block';
+
+            studentInfo.innerHTML = `الطالب: <strong>${name}</strong> | رقم التسجيل (NIS): <strong>${nis}</strong>`;
+            scoreValue.innerText = finalScore + " / 100";
+
+            if (finalScore >= 85) {
+                feedback.innerText = "ممتاز! لقد أتقنت مفاهيم وجوب الدعوة بشكل رائع.";
+                feedback.style.color = "#2ecc71";
+            } else if (finalScore >= 70) {
+                feedback.innerText = "جيد جداً. يرجى مراجعة قسم أسباب النزول والمفردات اللغوية مرة أخرى.";
+                feedback.style.color = "#f1c40f";
+            } else if (finalScore >= 60) {
+                feedback.innerText = "جيد. تحتاج إلى مراجعة أعمق للآيتين في هذا الفصل.";
+                feedback.style.color = "#f39c12";
+            } else {
+                feedback.innerText = "يحتاج إلى تحسين. يرجى إعادة قراءة الفصل كاملاً والتركيز على تفسير الآيتين.";
+                feedback.style.color = "#e74c3c";
+            }
+            
+            resultBox.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

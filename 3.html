@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفصل الثالث: وجوب الدعوة | تفسير متكامل مع علوم القرآن</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy-deep: #0a192f;
+            --navy-light: #112240;
+            --gold-primary: #d4af37;
+            --gold-light: #f3e5ab;
+            --cream: #f8f5f2;
+            --text-dark: #1a1a1a;
+            --text-muted: #4a4a4a;
+            --shadow-soft: 0 10px 30px -10px rgba(10, 25, 47, 0.15);
+            --shadow-gold: 0 10px 30px -10px rgba(212, 175, 55, 0.3);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 2.0;
+            font-size: 1.15rem;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Amiri', serif;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+
+        .modern-text { font-family: 'Tajawal', sans-serif; }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 1.5rem 2rem;
+            border-bottom: 3px solid var(--gold-primary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .back-link {
+            color: var(--gold-light);
+            text-decoration: none;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.95rem;
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--gold-primary);
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover { background: var(--gold-primary); color: var(--navy-deep); }
+
+        .book-title {
+            color: var(--gold-primary);
+            font-size: 1.2rem;
+            font-family: 'Amiri', serif;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 3px solid var(--gold-primary);
+        }
+
+        .hero .chapter-number {
+            display: inline-block;
+            background: var(--gold-primary);
+            color: var(--navy-deep);
+            padding: 0.5rem 2rem;
+            border-radius: 30px;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            color: var(--gold-primary);
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .hero .subtitle {
+            color: var(--gold-light);
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-style: italic;
+        }
+
+        .author-info {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            align-items: center;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.95rem;
+            color: #a8b2d1;
+        }
+
+        .author-info .dot { color: var(--gold-primary); }
+
+        /* CONTAINER */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        /* SECTION CARD */
+        .section-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 2rem;
+            overflow: hidden;
+            border-right: 5px solid var(--gold-primary);
+            transition: all 0.3s;
+        }
+
+        .section-card:hover { box-shadow: var(--shadow-gold); }
+
+        .section-header {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--gold-primary);
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.3s;
+        }
+
+        .section-header:hover { background: var(--navy-light); }
+
+        .section-letter {
+            background: var(--gold-primary);
+            color: var(--navy-deep);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .section-title {
+            flex: 1;
+            font-size: 1.4rem;
+            color: var(--gold-primary);
+        }
+
+        .toggle-icon {
+            color: var(--gold-light);
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .section-card.active .toggle-icon { transform: rotate(180deg); }
+
+        .section-content {
+            padding: 2rem;
+            display: none;
+        }
+
+        .section-card.active .section-content { display: block; }
+
+        .section-content p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        .definition-box {
+            background: var(--cream);
+            border-right: 4px solid var(--gold-primary);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .definition-box strong {
+            color: var(--navy-deep);
+            font-size: 1.1rem;
+        }
+
+        .highlight-term {
+            color: var(--gold-primary);
+            font-weight: bold;
+        }
+
+        .essence-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .essence-item {
+            background: var(--cream);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-top: 3px solid var(--gold-primary);
+        }
+
+        .essence-item h4 {
+            color: var(--navy-deep);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* TABEL */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .comparison-table th {
+            background: var(--navy-deep);
+            color: var(--gold-primary);
+            padding: 1.2rem;
+            text-align: right;
+            font-family: 'Amiri', serif;
+            font-size: 1.15rem;
+        }
+
+        .comparison-table td {
+            padding: 1.2rem;
+            border-bottom: 1px solid #eee;
+            color: var(--text-muted);
+            text-align: right;
+        }
+
+        .comparison-table tr:hover td { background: var(--cream); }
+
+        /* VIDEO BUTTON */
+        .video-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: linear-gradient(135deg, #c0392b, #e74c3c);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 1.5rem;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+            transition: all 0.3s;
+        }
+
+        .video-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
+        }
+
+        /* PRINCIPLE BOX */
+        .principle-box {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border-right: 4px solid var(--gold-primary);
+        }
+
+        .principle-box strong { color: var(--gold-primary); }
+
+        /* KEYWORDS */
+        .keywords-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .keywords-title {
+            color: var(--navy-deep);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .keywords-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            justify-content: center;
+        }
+
+        .keyword-tag {
+            background: var(--cream);
+            color: var(--navy-deep);
+            padding: 0.5rem 1.2rem;
+            border-radius: 30px;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.95rem;
+            border: 1px solid var(--gold-primary);
+            transition: all 0.3s;
+        }
+
+        .keyword-tag:hover {
+            background: var(--gold-primary);
+            color: var(--navy-deep);
+        }
+
+        /* QURAN VERSE */
+        .verse-section {
+            background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+            color: var(--cream);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+            border: 2px solid var(--gold-primary);
+            position: relative;
+        }
+
+        .verse-section::before,
+        .verse-section::after {
+            content: '❋';
+            color: var(--gold-primary);
+            font-size: 2rem;
+            position: absolute;
+        }
+
+        .verse-section::before { top: 10px; right: 20px; }
+        .verse-section::after { bottom: 10px; left: 20px; }
+
+        .quran-text {
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-size: 2rem;
+            color: var(--gold-primary);
+            line-height: 2.5;
+            margin-bottom: 1.5rem;
+            direction: rtl;
+        }
+
+        .verse-translation {
+            font-style: italic;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .verse-reference {
+            color: var(--gold-primary);
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+        }
+
+        /* QUIZ CTA */
+        .quiz-cta {
+            background: linear-gradient(135deg, var(--gold-primary) 0%, #b8941f 100%);
+            color: var(--navy-deep);
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .quiz-cta h3 {
+            color: var(--navy-deep);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .quiz-cta p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .quiz-btn {
+            display: inline-block;
+            background: var(--navy-deep);
+            color: var(--gold-primary);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .quiz-btn:hover {
+            transform: scale(1.05);
+            background: var(--navy-light);
+        }
+
+        /* NAVIGATION */
+        .chapter-nav {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-decoration: none;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid transparent;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-btn:hover {
+            border-color: var(--gold-primary);
+            transform: translateY(-3px);
+        }
+
+        .nav-btn .nav-label {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .nav-btn .nav-title {
+            color: var(--navy-deep);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .nav-btn.next { text-align: left; flex-direction: row-reverse; }
+
+        /* MODAL */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            inset: 0;
+            background: rgba(10, 25, 47, 0.95);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            position: relative;
+            width: 90%;
+            max-width: 900px;
+            aspect-ratio: 16/9;
+            background: #000;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid var(--gold-primary);
+        }
+
+        .modal-content iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: -45px;
+            left: 0;
+            color: var(--gold-primary);
+            font-size: 2.5rem;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--navy-deep);
+            color: var(--cream);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 3px solid var(--gold-primary);
+        }
+
+        footer h3 { color: var(--gold-primary); margin-bottom: 1rem; }
+        footer a { color: var(--gold-primary); text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .section-title { font-size: 1.1rem; }
+            .quran-text { font-size: 1.5rem; }
+            .header-content { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="back-link">→ قائمة المحتويات</a>
+            <div class="book-title">تفسير متكامل مع علوم القرآن</div>
+            <a href="4.html" class="back-link">الفصل الرابع ←</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <span class="chapter-number">الفصل الثالث من ٦</span>
+        <h1>وُجُوبُ الدَّعْوَةِ</h1>
+        <p class="subtitle">تفسيرُ آياتِ وجوبِ الدعوةِ في ضوءِ علومِ القرآنِ، مع تطبيقِ منهجِ أسبابِ النزولِ والمناسبةِ والمفرداتِ اللغويةِ في فهمِ آياتِ الدعوةِ إلى الأقربين والجهرِ بالحقِّ</p>
+        <div class="author-info">
+            <span>يوسري يالدي</span>
+            <span class="dot">·</span>
+            <span>المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</span>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <!-- SECTION A -->
+        <div class="section-card active">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">أ</div>
+                <h2 class="section-title">الدرس الأول: سورة الشعراء ٢١٤-٢١٦</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="verse-section" style="margin-top: 0;">
+                    <div class="quran-text">
+                        وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ ٢١٤ وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ ٢١٥ فَإِنۡ عَصَوۡكَ فَقُلۡ إِنِّي بَرِيٓءٞ مِّمَّا تَعۡمَلُونَ ٢١٦
+                    </div>
+                    <p class="verse-reference">— سورة الشعراء [٢٦]: ٢١٤-٢١٦</p>
+                </div>
+
+                <h3>١. دراسة مكية الآية ومدنيتها</h3>
+                <p>سورةُ الشعراءِ آياتُ ٢١٤-٢١٦ هي <span class="highlight-term">مَكِّيَّةٌ لا مَدَنِيَّةٌ</span>، وفقًا لإجماعِ أهلِ التفسيرِ والعلماءِ، لأنَّها نزلت في بدايةِ الدعوةِ النبويةِ قبل الهجرةِ إلى المدينةِ، حيثُ أُمرَ النبيُّ ﷺ بإنذارِ عشيرتِه الأقربين (الآية ٢١٤) ثمَّ خفضِ جناحِه للمؤمنين (٢١٥) وتحذيرِ المعرضين عن عذابٍ شديد (٢١٦)، وهذا السياقُ يتطابقُ مع الفترةِ المكيةِ المبكرةِ.</p>
+                <p>في التفاسيرِ المعتمدةِ كتفسيرِ الطبري وابنِ كثيرٍ والجلالينِ، يُصَنَّفُ السورةُ بأكملِها مكيةً، وهذه الآياتُ جزءٌ من سياقِ الدعوةِ السريةِ الأولى للنبيِّ ﷺ إلى أهلِ بيتِه كأبي طالبٍ وحمزةَ وعثمانِ بنِ عفانَ، قبل الإعلانِ العلنيِّ، مما يُثبِتُ مكيتَها بنصِّ الآثارِ والإجماعِ التاريخيِّ للمفسِّرين.</p>
+
+                <h3>٢. سبب النزول</h3>
+                <div class="definition-box">
+                    <p>أخرج ابنُ جريرٍ الطبريُّ عن ابنِ جُريجٍ قال: لما نزلت: {<strong>وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ</strong>} بدأ بأهلِ بيتِه وفصيلتِه، فشَقَّ ذلك على المسلمين فأنزل اللهُ: {<strong>وَاخْفِضْ جَناحَكَ لِمَنِ اتَّبَعَكَ مِنَ الْمُؤْمِنِينَ</strong>}.</p>
+                </div>
+
+                <h3>٣. المناسبة</h3>
+                <p>بعد أن بالغ اللهُ تعالى في تسليةِ رسولِه أولاً بقصصِ الأنبياءِ وما تبعَها، ثمَّ أقام الحجةَ على نبوتِه ثانياً، ثمَّ أجاب عن سؤالِ المنكرين، أمرَه بعد ذلك بما يتعلَّقُ بالتبليغِ والرسالةِ، فرتَّبَ له طريقَ الإنذارِ بدءاً بالأقربِ فالأقربِ، والرفقِ بالمؤمنين، ثمَّ ختم وصاياهُ له بالتوكلِ عليه تعالى وحده.</p>
+
+                <h3>٤. المفردات اللغوية</h3>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li><strong>{وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ}:</strong> وهم بنو هاشمٍ وبنو عبدِ المطلبِ.</li>
+                    <li><strong>{وَاخْفِضْ جَنَاحَكَ}:</strong> أي ألِنْ جانبَك وتواضعْ.</li>
+                    <li><strong>{فَإِنْ عَصَوْكَ}:</strong> أي أبَوا قبولَ دعوتِك إلى التوحيدِ، ورفضوا ما تدعوهم إليه.</li>
+                    <li><strong>{فَقُلْ إِنِّي بَرِيءٌ مِّمَّا تَعْمَلُونَ}:</strong> أي من عبادةِ غيرِ اللهِ سبحانه وتعالى.</li>
+                </ul>
+
+                <h3>٥. التفسير</h3>
+                <p>{<strong>وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ</strong>} أي خَوِّفْ أقاربَك الأقربَ منهم فالأقربَ من عذابِ اللهِ إن لم يؤمنوا، روي أنَّه ﷺ قام حين نزلت عليه {وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ} فقال: «يا معشرَ قريشٍ اشتروا أنفسَكم من اللهِ لا أُغني عنكم من اللهِ شيئاً، يا بني عبدِ منافَ لا أغني عنك من اللهِ شيئاً، يا عباسُ بنَ عبدِ المطلبِ لا أغني عنك من اللهِ شيئاً، يا صفيةُ عمةَ رسولِ اللهِ لا أغني عنك من اللهِ شيئاً، يا فاطمةُ بنتَ محمدٍ سليني ما شئتِ لا أُغني عنك من اللهِ شيئاً».</p>
+                <p>قال المفسِّرون: وإنَّما أُمر ﷺ بإنذارِ أقاربِه أولاً لئلا يظنَّ أحدٌ به المحاباةَ واللطفَ معهم، فإذا تشدَّد على نفسِه وعلى أقاربِه كان قولُه أنفعَ وكلامُه أنجعَ.</p>
+                <p>{<strong>وَاخْفِضْ جَنَاحَكَ لِمَنِ اتَّبَعَكَ مِنَ الْمُؤْمِنِينَ</strong>} أي تواضعْ وأَلِنْ جانبَك لأتباعِك المؤمنينَ.</p>
+
+                <h3>٦. من فوائد الآيات</h3>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li>تقريرُ قاعدةِ البدءِ بالأقاربِ في كلِّ شيءٍ لأنَّهم ألصقُ بقريبِهم من غيرِهم.</li>
+                    <li>مشروعيةُ لينِ الجانبِ والتواضعِ للمؤمنينَ لا سيما الحديثي عهدٍ بالإسلامِ.</li>
+                    <li>وجوبُ البراءةِ من الشركِ وأهلِه.</li>
+                </ul>
+
+                <h3>٧. علاقة علوم القرآن بتفسير الآية</h3>
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>منهج المنطوق</h4>
+                        <p>يعتمد على أخذِ المعنى الظاهرِ والصريحِ من نصِّ الآيةِ كما ورد في القرآنِ، دون تحريفٍ أو تعديلٍ، مع فهمِ مدلولاتِ الكلماتِ في لغةِ العربِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>دمج العام والخاص</h4>
+                        <p>الآيةُ تخاطبُ بشكلٍ عامٍّ جميعَ الناسِ لكن مع تخصيصٍ للقرابةِ خاصةً الوصيةِ على الأقربين من أجلِ ضمانِ العدالةِ والتبليغِ الصادقِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>الاعتبار بأسباب النزول</h4>
+                        <p>توظيفُ القصصِ والسيرِ والوقائعِ التي كانت سبباً في نزولِ الآيةِ لفهمِ السياقِ التاريخيِّ والاجتماعيِّ، مثل قصةِ إنذارِ النبيِّ ﷺ لأقاربِه.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>التفسير الموضوعي</h4>
+                        <p>يربطُ المفسِّرُ بين اللغةِ والمقاصدِ الشرعيةِ والسياقِ الاجتماعيِّ والروحيِّ في حياةِ المسلمينَ، حيث يؤكِّدُ على أن الإنذارَ بالأقربينَ أولاً يضمن عدمَ المحاباةِ.</p>
+                    </div>
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_SHUARA">
+                    ▶🎬 عرض الفيديو: تفسير سورة الشعراء ٢١٤-٢١٦
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION B -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">ب</div>
+                <h2 class="section-title">الدرس الثاني: سورة الحجر ٩٤-٩٦</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="verse-section" style="margin-top: 0;">
+                    <div class="quran-text">
+                        فَٱصۡدَعۡ بِمَا تُؤۡمَرُ وَأَعۡرِضۡ عَنِ ٱلۡمُشۡرِكِينَ ٩٤ إِنَّا كَفَيۡنَٰكَ ٱلۡمُسۡتَهۡزِءِينَ ٩٥ ٱلَّذِينَ يَجۡعَلُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَۚ فَسَوۡفَ يَعۡلَمُونَ ٩٦
+                    </div>
+                    <p class="verse-reference">— سورة الحجر [١٥]: ٩٤-٩٦</p>
+                </div>
+
+                <h3>١. دراسة مكية الآية ومدنيتها</h3>
+                <p>في تفسيرَيْ ابنِ كثيرٍ والجلالينِ، تُصَنَّفُ السورةُ كلُّها <span class="highlight-term">مَكِّيَّةً بالإجماعِ</span>. وهذه الآياتُ تحذيرٌ من تكذيبِ المؤمنينَ بغيرِ علمٍ أو تحقيقٍ، وهي جزءٌ من السياقِ المكيِّ الذي يركِّزُ على تثبيتِ النبيِّ ﷺ على أذى قومِه وكفايةِ اللهِ له شرَّ المستهزئين.</p>
+
+                <h3>٢. سبب النزول</h3>
+                <div class="definition-box">
+                    <p>نزولُ الآيةِ (٩٥): {<strong>إِنّا كَفَيْناكَ</strong>}: أخرج البزَّارُ والطبرانيُّ عن أنسِ بنِ مالكٍ قال: مرَّ النبيُّ ﷺ على أناسٍ بمكةَ، فجعلوا يغمِزون في قفاه، ويقولون: هذا الذي يزعمُ أنَّه نبيٌّ، ومعه جبريلُ، فغمز جبريلُ بأصبعِه، فوقع مثلُ الظُّفْرِ في أجسادِهم، فصارت قُروحاً حتى نَتَنوا، فلم يستطعْ أحدٌ أن يدنو منهم، فأنزل اللهُ: {<strong>إِنّا كَفَيْناكَ الْمُسْتَهْزِئِينَ</strong>}.</p>
+                </div>
+
+                <h3>٣. المناسبة</h3>
+                <p>لما صبَّر اللهُ تعالى محمداً على أذى قومِه، وأمرَه بأن يصفحَ الصفحَ الجميلَ، أتبع ذلك بذكرِ النعمِ العظيمةِ التي خصَّ اللهُ تعالى محمداً ﷺ بها؛ لأنَّ الإنسانَ إذا تذكَّر كثرةَ نعمِ اللهِ عليه، سهُل عليه الصفحُ والتجاوزُ.</p>
+
+                <h3>٤. المفردات اللغوية</h3>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li><strong>{فَاصْدَعْ بِمَا تُؤْمَرُ}:</strong> أي اجهرْ به واعرضْه كما أمرك ربُّك.</li>
+                    <li><strong>{وَأَعْرِضْ عَنِ الْمُشْرِكِينَ}:</strong> أي لا تُبالِ بهم وأعرِضْ عن أفعالِهم.</li>
+                    <li><strong>{الْمُسْتَهْزِئِينَ}:</strong> الذين سخروا من دعوةِ النبيِّ ﷺ.</li>
+                    <li><strong>{كَفَيْنَاكَ}:</strong> أي أغنيناك وحفظناك من شرِّهم.</li>
+                </ul>
+
+                <h3>٥. التفسير</h3>
+                <p>{<strong>فَاصْدَعْ بِمَا تُؤْمَرُ</strong>} أي اجهرْ بدعوةِ لا إله إلا اللهُ محمدٌ رسولُ اللهِ، وما تؤمرُ ببيانِه والدعوةِ إليه أو التنفيرِ منه.</p>
+                <p>{<strong>وَأَعْرِضْ عَنِ الْمُشْرِكِينَ</strong>} أي ولا تُبالِ بهم.</p>
+                <p>{<strong>إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ</strong>} والمرادُ بهؤلاء المستهزئين الذين وعدَ تعالى بكفايةِ رسولِه شرَّهم: الوليدُ بنُ المغيرةِ، والعاصُ بنُ وائلٍ، وعديُّ بنِ قيسٍ، والأسودُ بنُ عبدِ يغوثَ، كلُّهم ماتوا بآفاتٍ مختلفةٍ في أمدٍ يسيرٍ، عليهم لعائنُ اللهِ تعالى.</p>
+
+                <h3>٦. من فوائد الآيات</h3>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li>مشروعيةُ الجهرِ بالحقِّ وبيانِه لا سيما إذا لم يكن هناك اضطهادٌ.</li>
+                    <li>وجوبُ الإعراضِ عن المستهزئين وعدمِ الاكتراثِ بهم.</li>
+                    <li>ثقةُ الداعيةِ بأنَّ اللهَ يكفيِه شرَّ أعدائِه.</li>
+                </ul>
+
+                <h3>٧. علاقة علوم القرآن بتفسير الآية</h3>
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>منهج المنطوق</h4>
+                        <p>يتمُّ أخذُ المعنى الظاهرِ والصريحِ للكلماتِ في الآياتِ، مثلُ قوله تعالى: {فَاصْدَعْ بِمَا تُؤْمَرُ} أي أبلغْ علناً بدعوةِ التوحيدِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>التفسير بأسباب النزول</h4>
+                        <p>يُراعى في تفسيرِ هذه الآياتِ الوقائعُ التاريخيةُ التي نزلت من أجلِها، مثلُ المستهزئين الذين كُفِيَ رسولُ اللهِ شرَّهم.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>دمج العام والخاص</h4>
+                        <p>الآياتُ تخاطبُ الناسَ جميعاً (العامُ) لكنها تشيرُ إلى واقعةٍ خاصةٍ تتعلقُ بالمستكبرين والمستهزئين (الخاصُ).</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>التفسير الموضوعي</h4>
+                        <p>يربطُ المفسِّرُ بين المعاني اللغويةِ والسياقاتِ الاجتماعيةِ والتاريخيةِ والمعاني الروحيةِ التي تُسهمُ في فهمٍ شاملٍ للآياتِ.</p>
+                    </div>
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_HIJR">
+                    ▶🎬 عرض الفيديو: تفسير سورة الحجر ٩٤-٩٦
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION C -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">ج</div>
+                <h2 class="section-title">مقارنة بين الآيتين</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>وفيما يلي مقارنةٌ جوهريةٌ بين الآيتين في هذا الفصلِ من حيث الموضوعُ والمنهجُ:</p>
+
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">الجانب</th>
+                            <th style="width: 40%;">الشعراء: ٢١٤-٢١٦</th>
+                            <th style="width: 40%;">الحجر: ٩٤-٩٦</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>الموضوع</strong></td>
+                            <td>البدءُ بالدعوةِ إلى الأقربين</td>
+                            <td>الجهرُ بالدعوةِ والإعراضُ عن المشركين</td>
+                        </tr>
+                        <tr>
+                            <td><strong>المرحلة</strong></td>
+                            <td>بدايةُ الدعوةِ السريةِ ثم الإعلانِ</td>
+                            <td>مرحلةُ الجهرِ الكاملِ بالدعوةِ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الأمر الرئيسي</strong></td>
+                            <td>إنذارُ الأقربين أولاً</td>
+                            <td>الإعلانُ الجليُّ بالدعوةِ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>التعامل مع المعارضين</strong></td>
+                            <td>البراءةُ ممن عصى</td>
+                            <td>الإعراضُ عنهم وكفايةُ اللهِ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>التعامل مع المؤمنين</strong></td>
+                            <td>خفضُ الجناحِ والتواضعُ</td>
+                            <td>الصبرُ على الأذى</td>
+                        </tr>
+                        <tr>
+                            <td><strong>المنهج التفسيري</strong></td>
+                            <td>المنطوق، العام والخاص، أسباب النزول</td>
+                            <td>المنطوق، أسباب النزول، الموضوعي</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الدرس الدعوي</strong></td>
+                            <td>البدءُ بالأقربين وعدمُ المحاباةِ</td>
+                            <td>الشجاعةُ في الجهرِ بالحقِّ والثقةُ باللهِ</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_COMPARE3">
+                    ▶🎬 عرض الفيديو: المقارنة بين الآيتين
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION D -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">د</div>
+                <h2 class="section-title">دراسة حالة تطبيقية في المدرسة</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>في سياقِ المدرسةِ الثانويةِ الإسلاميةِ الدينيةِ "ليمو جوراي"، يتمُّ تطبيقُ مفاهيمِ وجوبِ الدعوةِ من خلالِ:</p>
+
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>👨‍👩‍👧 الدعوة للأقربين</h4>
+                        <p>يبدأ الطلابُ بدعوةِ أسرِهم وأقاربِهم إلى الخيرِ قبل غيرِهم، تطبيقاً لقولِه تعالى: {وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ}.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🎓 التواضع مع الزملاء</h4>
+                        <p>تطبيقُ مبدأِ {وَاخْفِضْ جَنَاحَكَ لِمَنِ اتَّبَعَكَ} في التعاملِ مع الزملاءِ الجددِ والحديثي عهدٍ بالالتزامِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>📢 الجهر بالحق</h4>
+                        <p>تدريبُ الطلابِ على الشجاعةِ في إعلانِ الحقِّ والدعوةِ إليه دون خوفٍ من المستهزئين.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🛡️ الثقة بالله</h4>
+                        <p>تعليمُ الطلابِ أن اللهَ يكفيهم شرَّ من يعارضُهم إذا قاموا بواجبِ الدعوةِ بصدقٍ وإخلاصٍ.</p>
+                    </div>
+                </div>
+
+                <div class="principle-box">
+                    <strong>📌 مبدأ:</strong> الدعوةُ إلى اللهِ ليستْ حِكراً على العلماءِ فحسب، بل هي واجبٌ على كلِّ مسلمٍ بحسبِ قدرَتِه، وتبدأُ من الأقربين ثم تمتدُّ إلى المجتمعِ كلِّه، مع التواضعِ مع المؤمنين والشجاعةِ في الجهرِ بالحقِّ.
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_CASE3">
+                    ▶🎬 عرض الفيديو: تطبيق وجوب الدعوة في المدرسة
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION E -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">هـ</div>
+                <h2 class="section-title">أهمية دراسة وجوب الدعوة في التعليم الإسلامي</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>في عصرِ التحولاتِ التعليميةِ المتسارعةِ، يزدادُ فهمُ وجوبِ الدعوةِ في التعليمِ الإسلاميِّ أهميةً لأسبابٍ استراتيجيةٍ عدةٍ:</p>
+
+                <div class="essence-grid">
+                    <div class="essence-item">
+                        <h4>🌐 تحديات العولمة</h4>
+                        <p>يجب على الطلابِ الحفاظَ على قيمِ الدعوةِ الإسلاميةِ مع التعاملِ مع المجتمعاتِ المتعددةِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>💻 الثورة الرقمية</h4>
+                        <p>يتطلب العصرُ الرقميُّ دعوتاً حكيمةً عبر وسائلِ التواصلِ الاجتماعيِّ مع تجنُّبِ خطابِ الكراهيةِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🎯 الشجاعة في الحق</h4>
+                        <p>يحتاج جيلُ زد وألفا إلى تدريبٍ على الشجاعةِ في إعلانِ الحقِّ والدعوةِ إليه دون خوفٍ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>👨‍🎓 شخصية الطلاب</h4>
+                        <p>يحتاج الطلابُ إلى منهجٍ تعليميٍّ يفهمُ خصائصِهم مع غرسِ قيمِ الدعوةِ والحكمةِ فيهم.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🏛️ احترافية المؤسسة</h4>
+                        <p>تحتاج المؤسساتُ التعليميةُ الإسلاميةُ إلى تخريجِ دعاةٍ محترفين قادرين على التبليغِ بالحكمةِ.</p>
+                    </div>
+                    <div class="essence-item">
+                        <h4>🕌 تكامل العلوم</h4>
+                        <p>يجب أن يكون التعليمُ قادراً على دمجِ علومِ الدعوةِ مع علومِ القرآنِ بتناغمٍ.</p>
+                    </div>
+                </div>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_URGENCY3">
+                    ▶🎬 عرض الفيديو: أهمية وجوب الدعوة
+                </button>
+            </div>
+        </div>
+
+        <!-- SECTION F -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">و</div>
+                <h2 class="section-title">نقاط مهمة للاختبار</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="principle-box">
+                    <strong>◆ النقاط المهمة للاختبار:</strong>
+                    <ul style="padding-right: 1.5rem; line-height: 2; margin-top: 1rem;">
+                        <li>فهمُ الفرقِ بين الآياتِ المكيةِ والمدنيةِ ومنهجِ الدراسةِ فيها.</li>
+                        <li>إتقانُ أسبابِ نزولِ الآيتين (الشعراء ٢١٤-٢١٦، الحجر ٩٤-٩٦).</li>
+                        <li>حفظُ المفرداتِ اللغويةِ الرئيسيةِ: عشيرتك الأقربين، اخفض جناحك، بريءٌ، فاصدع، المستهزئين.</li>
+                        <li>فهمُ منهجِ المنطوقِ ودمجِ العامِّ والخاصِّ في تفسيرِ الآيتين.</li>
+                        <li>إتقانُ الفرقِ بين مرحلةِ الدعوةِ السريةِ ومرحلةِ الجهرِ بالدعوةِ.</li>
+                        <li>القدرةُ على تطبيقِ قيمِ الدعوةِ والحكمةِ في السياقِ المدرسيِّ.</li>
+                        <li>فهمُ العلاقةِ بين الإنذارِ بالأقربين وعدمِ المحاباةِ.</li>
+                        <li>إدراكُ مبدأِ الثقةِ باللهِ في مواجهةِ المستهزئين.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION G -->
+        <div class="section-card">
+            <div class="section-header" onclick="toggleSection(this)">
+                <div class="section-letter">ز</div>
+                <h2 class="section-title">المرجعية والتوثيق العلمي</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <p>اعتمد هذا الفصلُ على المصادرِ التاليةِ في تفسيرِ الآياتِ وعلومِ القرآنِ:</p>
+                <ul style="padding-right: 1.5rem; line-height: 2;">
+                    <li><strong>ابن كثير:</strong> تفسير القرآن العظيم (الرياض: دار طيبة، ١٩٩٩).</li>
+                    <li><strong>وهبة الزحيلي:</strong> التفسير المنير (دمشق: دار الفكر، ٢٠١٤).</li>
+                    <li><strong>أبو بكر جابر الجزائري:</strong> أيسر التفاسير لكلام العلي الكبير (١٩٩٠).</li>
+                    <li><strong>محمد علي الصابوني:</strong> صفوة التفاسير (القاهرة: دار الصابوني، ١٩٩٧).</li>
+                    <li><strong>الطبري:</strong> جامع البيان عن تأويل آي القرآن (القاهرة: دار هجر، ٢٠٠١).</li>
+                    <li><strong>السيوطي والمحلي:</strong> تفسير الجلالين (بيروت: دار المعرفة، ١٩٩٦).</li>
+                    <li><strong>الواحدي:</strong> أسباب النزول (بيروت: دار الكتب العلمية، ١٩٩١).</li>
+                    <li><strong>السيوطي:</strong> الإتقان في علوم القرآن (بيروت: دار الفكر، ٢٠٠٧).</li>
+                </ul>
+
+                <button class="video-btn" onclick="openVideoModal(this)" data-video-link="https://www.youtube.com/embed/CONTOH_VIDEO_REFERENCES3">
+                    ▶🎬 عرض الفيديو: مصادر التفسير وعلوم القرآن
+                </button>
+            </div>
+        </div>
+
+        <!-- KEYWORDS -->
+        <div class="keywords-section">
+            <h3 class="keywords-title">◆ الكلمات المفتاحية لهذا الفصل</h3>
+            <div class="keywords-list">
+                <span class="keyword-tag">وجوب الدعوة</span>
+                <span class="keyword-tag">الإنذار</span>
+                <span class="keyword-tag">العشيرة الأقربين</span>
+                <span class="keyword-tag">خفض الجناح</span>
+                <span class="keyword-tag">التواضع</span>
+                <span class="keyword-tag">البراءة من الشرك</span>
+                <span class="keyword-tag">الجهر بالحق</span>
+                <span class="keyword-tag">الإعراض عن المشركين</span>
+                <span class="keyword-tag">المستهزئون</span>
+                <span class="keyword-tag">كفاية الله</span>
+                <span class="keyword-tag">أسباب النزول</span>
+                <span class="keyword-tag">المناسبة</span>
+                <span class="keyword-tag">المنطوق</span>
+                <span class="keyword-tag">العام والخاص</span>
+            </div>
+        </div>
+
+        <!-- QURAN VERSE -->
+        <div class="verse-section">
+            <div class="quran-text">
+                ٱدۡعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلۡحِكۡمَةِ وَٱلۡمَوۡعِظَةِ ٱلۡحَسَنَةِۖ وَجَٰدِلۡهُم بِٱلَّتِي هِيَ أَحۡسَنُۚ
+            </div>
+            <p class="verse-translation">"ادعُ إلى سبيلِ ربِّك بالحكمةِ والموعظةِ الحسنةِ، وجادلْهم بالتي هي أحسنُ."</p>
+            <p class="verse-reference">— سورة النحل [١٦]: ١٢٥</p>
+        </div>
+
+        <!-- QUIZ CTA -->
+        <div class="quiz-cta">
+            <h3>📝 اختبر فهمك</h3>
+            <p>بعد دراسةِ الفصلِ الثالثِ، قِسْ فهمَك من خلالِ الاختبارِ التكوينيِّ المُعَدِّ. أجبْ عن الأسئلةِ باختيارِ الإجابةِ الصحيحةِ.</p>
+            <a href="uji-formatif-3.html" class="quiz-btn">📝 اتبع الاختبار التكويني للفصل الثالث ←</a>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="chapter-nav">
+            <a href="2.html" class="nav-btn prev">
+                <div>
+                    <span class="nav-label">→ العودة</span>
+                    <span class="nav-title">الفصل الثاني: بناء الشخصية والأسرة</span>
+                </div>
+            </a>
+            <a href="4.html" class="nav-btn next">
+                <div>
+                    <span class="nav-label">التالي ←</span>
+                    <span class="nav-title">الفصل الرابع: التوسط في الدين</span>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- VIDEO MODAL -->
+    <div id="videoModal" class="modal" onclick="closeVideoModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-modal" onclick="closeVideoModal()">&times;</span>
+            <iframe id="videoFrame" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>تفسير متكامل مع علوم القرآن</h3>
+        <p style="font-size: 1.1rem;">يوسري يالدي | المدرسة الثانوية الإسلامية الدينية "ليمو جوراي"</p>
+        <p style="font-family: 'Tajawal', sans-serif; font-size: 0.9rem; color: #a8b2d1; margin-top: 0.5rem;">
+            كتاب دراسي للطلاب ومعلمي التربية الإسلامية · جميع الحقوق محفوظة بموجب القانون
+        </p>
+        <p style="margin-top: 1rem;">
+            <a href="mailto:yusriyaldi@gmail.com">yusriyaldi@gmail.com</a>
+        </p>
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: #5a6a8a;">
+            © ٢٠٢٦ · حقوق الطبع والنشر محفوظة
+        </p>
+    </footer>
+
+    <script>
+        // Toggle Section (Accordion)
+        function toggleSection(header) {
+            const card = header.parentElement;
+            card.classList.toggle('active');
+        }
+
+        // Video Modal
+        function openVideoModal(button) {
+            const videoLink = button.getAttribute('data-video-link');
+            const modal = document.getElementById('videoModal');
+            const videoFrame = document.getElementById('videoFrame');
+            
+            videoFrame.src = videoLink + "?autoplay=1";
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideoModal(event) {
+            if (!event || event.target.id === 'videoModal' || event.target.className === 'close-modal') {
+                const modal = document.getElementById('videoModal');
+                const videoFrame = document.getElementById('videoFrame');
+                
+                videoFrame.src = "";
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
